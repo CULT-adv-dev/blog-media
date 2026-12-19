@@ -1,6 +1,6 @@
 # Protegge le pagine #hm dalle regole del tema Salient (numeri, etichette, sottolineature, margini ai lati)
 import re,base64,urllib.parse
-CSS="#hm dt,#hm dd{font-family:inherit;padding:0;text-transform:none}#hm em{font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit}#hm label,#hm label span{color:#000!important;font-family:inherit}"
+CSS="#hm h1,#hm h2,#hm h3{font-weight:700}#hm i{font-family:inherit}#hm dt,#hm dd{font-family:inherit;padding:0;text-transform:none}#hm em{font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit}#hm label,#hm label span{color:#000!important;font-family:inherit}"
 JS="(function(){var h=document.getElementById('hm');function f(){h.style.margin='0';var r=h.getBoundingClientRect(),w=document.documentElement.clientWidth,m=function(v){return Math.min(30,Math.max(0,v))};h.style.margin='0 -'+m(w-r.right)+'px 0 -'+m(r.left)+'px'}f();addEventListener('resize',f);addEventListener('load',f)})();"
 def decode(c): return urllib.parse.unquote(base64.b64decode(re.search(r'\[vc_raw_html\](.*?)\[/vc_raw_html\]',c,re.S)[1]).decode())
 def patch(h):
