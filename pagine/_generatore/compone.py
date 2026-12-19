@@ -8,6 +8,9 @@ ROW='[vc_row type="in_container" text_color="dark" text_align="left" top_padding
 def fai(k):
     c=open(W+f'page_{k}.html').read(); h=tema.patch(tema.decode(c)); slug=json.load(open(W+f'meta_{k}.json'))['slug']; coda=''
     h=h.replace('@@HSF@@',HSF).replace('@@HSC@@',HSC).replace('@@CAL@@',CAL); assert '@@' not in h
+    if k=='gu':
+        n=h; h=re.sub(r'<a([^>]*)#modulo([^>]*)>Compila il modulo</a>',r'<a\1https://cultadv.com/contatti/\2>Scrivici dal form</a>',h); assert n!=h
+        n=h; h=re.sub(r'<a[^>]*contatti/[^>]*>Richiedi un preventivo</a>','',h); assert n!=h
     if k in('pp','cp','pd','cg'):
         o=open(f'/tmp/old/{slug}.txt').read()
         if k=='cg': o=re.search(r'\[vc_column_text[^\]]*\](.*)\[/vc_column_text\]',o,re.S)[1]
