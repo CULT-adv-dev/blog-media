@@ -15,9 +15,10 @@ css=f'''
 {A} .meta-category{{position:relative!important;display:flex!important;flex-wrap:wrap!important;gap:6px!important;inset:auto!important;margin:0!important;padding:0!important;transform:none!important;opacity:1!important;z-index:6!important}}
 {A} .meta-category a{{position:static!important;display:block!important;margin:0!important;padding:5px 12px!important;border:0!important;border-radius:99px!important;background:#f1f3f2!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;font-size:13px!important;text-decoration:none!important;font-weight:600!important;line-height:1.35!important;color:#000!important;opacity:1!important;transform:none!important}}
 {A} .meta-category a::before,{A} .meta-category a::after{{display:none!important}}
-{A} .post-header{{position:static!important;margin:0!important;padding:0!important;transform:none!important;opacity:1!important}}
-{A} h3.title,{A} h3.title a{{margin:0!important;padding:0!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;font-size:21px!important;font-weight:700!important;line-height:1.3!important;letter-spacing:-.03em!important;text-transform:none!important;color:#000!important;opacity:1!important;transform:none!important;text-shadow:none!important;text-decoration:none!important}}
+{A} .post-header{{width:100%!important;max-width:none!important;position:static!important;margin:0!important;padding:0!important;transform:none!important;opacity:1!important}}
+{A} h3.title,{A} h3.title a{{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;font-size:21px!important;font-weight:700!important;line-height:1.3!important;letter-spacing:-.03em!important;text-transform:none!important;color:#000!important;opacity:1!important;transform:none!important;text-shadow:none!important;text-decoration:none!important}}
 {A} .excerpt{{margin:0!important;padding:0!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;font-size:16px!important;line-height:1.55!important;color:#3a403d!important}}
+body.archive .posts-container{{margin-top:34px!important}}
 body.archive .section-title h1{{font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.05em!important;line-height:1.1!important}}
 @media(min-width:1001px){{
 :is(body.archive,body.search) .posts-container article.post:first-of-type{{grid-column:1/-1!important}}
