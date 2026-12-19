@@ -16,8 +16,8 @@
   "sha256": "682510f0cbcd0eca9addb285ea060c2f069f6731128dfd8cd33f4bee85c3fd68"
  },
  "17775": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/9afe9b1270578b30146bdf95e3336ac2e02bb4e2/pagine/strumenti-webmarketing/page.txt",
-  "sha256": "e6720e8c0245c9e0ceb67ef281d025f150b7187cedaaa6184b2a2c76cf882af5"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/5abf858078c6d290e66e898b995eec4680889574/pagine/strumenti-webmarketing/page.txt",
+  "sha256": "439452fb9908ed0fea7b0c3829435644629a073a77db9521cca40bea063473c2"
  },
  "17249": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/eba0261c6857377db73cbb4006c0233bee38a8c8/pagine/guida-alla-lead-generation/page.txt",
@@ -178,5 +178,9 @@
  "20504": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/9afe9b1270578b30146bdf95e3336ac2e02bb4e2/casi-studio/ghione/page.txt",
   "sha256": "26df517581661b3630c3f0e89108e7cc092eaaf78927de9a927aebbb6625b048"
+ },
+ "20701": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/5abf858078c6d290e66e898b995eec4680889574/pagine/osservatorio-costo-per-lead/page.txt",
+  "sha256": "31ac73571edc06079a7dd64aeb59402ded0c8b37d40633176c55d97b37dbd9f6"
  }
 }
