@@ -39,6 +39,9 @@ def chip(c,a,b): return f'<span class="{c}"><strong>{a}</strong>{b}</span>'
 def avviso(i,a,b): return f'<span class="fbn">{O(i,42)}<span><strong>{a}</strong>{b}</span></span>'
 def casi(me='baro',g=1): return altricasi(me).replace('Gli altri casi studio','Campagne vere, con i numeri').replace('<section class="sec">',f'<section class="sec"{bg(g)}>',1)
 CERT=cert.replace('I nostri clienti','Abbiamo generato lead e collaborato con')
+_ci=cert.index('<h2 style',cert.index('cf2')+60); _cj=cert.index('</div>',_ci)
+CERTA='<section class="clalto" style="padding:56px 0 40px"><div class="w">'+re.sub(r'font-size:clamp\([^)]*\);margin:[^"]*','font-size:clamp(24px,2.400vw,34px);margin:0 0 26px',cert[_ci:_cj]).replace('I nostri clienti','Abbiamo generato lead e collaborato con')+cert[_cj:]
+CERTB=cert[:_ci]+'</div></section>'
 def griglia(h,p,L,g=1): return f'''<section class="sec"{bg(g)}><div class="w">{intro(h,p)}<ul class="lgt{'' if g else ' pgt'}">'''+''.join(f'<li><a href="{S}{u}">{O(i,54)}<strong>{t}</strong></a></li>' for i,t,u in L)+'</ul></div></section>'
 CSSP=''
 META={}

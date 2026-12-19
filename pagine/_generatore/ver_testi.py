@@ -11,6 +11,7 @@ def vert(u,nome,h1,lead,sc,chi,gi,pan,dove,ca2,met,reg,fq,ult,ban):
     q=q[:i]+f'<p class="bc"><a href="{S}">CULT adv</a> &#187; <a href="{S}lead-generation/">Lead Generation</a> &#187; {nome}'+q[j:]
     q=q.replace('href="#risultati"','href="#gioco"').replace('Vai ai risultati','Mettiti alla prova')
     q+=nums([('Verifica','prima di ogni campagna'),('Consenso','documentato per ogni contatto'),('Zero','promesse di guadagno'),('Esclusivi','i lead sono soltanto tuoi')] if 'forex' in u else NUM)
+    q+=CERTA
     q+=due(chi[0],chi[1],box(chi[2],chi[3]))
     q+=gioco(gi[0],[gi[1],f'<ul class="kl lgl">{"".join(ck(x) for x in gi[2])}</ul>'],gi[3],gi[4],gi[5])
     q+=pannelli(*pan)
@@ -19,7 +20,7 @@ def vert(u,nome,h1,lead,sc,chi,gi,pan,dove,ca2,met,reg,fq,ult,ban):
     q+=metodo(met[0],met[1])
     if reg: q+=due(reg[0],reg[1],box(reg[2],reg[3],1),1)
     q+=banner(ban[0],ban[1],'Parliamone')
-    q+=casi('baro')+CERT
+    q+=casi('baro')+CERTB
     q+=faqs(*fq)
     n=[k3 for k3,x in enumerate(SETT) if x[2]==u][0]; al=[SETT[(n+k3)%len(SETT)] for k3 in range(1,9)]
     q+=griglia('Generiamo lead anche in altri settori','Ogni settore ha domande, tempi e regole diverse. Scegline uno e guarda come lavoriamo.',al,0)
