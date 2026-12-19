@@ -20,6 +20,7 @@ def fai(k):
     if k=='bl':
         o=open('/tmp/old/blog-cult-adv.txt').read(); n=o[o.index('[vc_row type="in_container"'):].replace('top_margin="-5%" ',''); assert 'recent_posts' not in n
         m=n.replace('post_offset="3"','post_offset="0"'); assert m!=n
+        n=m; m=m.replace('load_in_animation="perspective"','load_in_animation="none"'); assert m!=n
         coda=m
     p=tema.encode(c,h)+coda
     os.makedirs(OUT+slug,exist_ok=True); open(OUT+slug+'/page.txt','w').write(p); open(OUT+slug+'/s.html','w').write(h+(re.sub(r'\[[^\]]*\]','',coda) if k!='bl' else ''))
