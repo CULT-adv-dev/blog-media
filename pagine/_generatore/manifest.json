@@ -112,8 +112,8 @@
   "sha256": "6188369337a5891d359a88157201bcd1b02bfcc1086e9b02fe1ee0755acb731b"
  },
  "17026": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/9afe9b1270578b30146bdf95e3336ac2e02bb4e2/pagine/clienti/page.txt",
-  "sha256": "32162db9e3d491555ce305e2fa8c68ec4428352af378c52b0037b7457e31b7f3"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/pagine/clienti/page.txt",
+  "sha256": "c7254a1b91b8818273c6656e401679fbcd57785cb40a602ecd93e2636ec91e71"
  },
  "5820": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/79d4c2eed9974765e7b464bb673f7d95cf430278/pagine/servizi/page.txt",
@@ -164,8 +164,8 @@
   "sha256": "bc9e82af96ca16c513c893e968688d3fb97f3fd1b7359337660961fd82f0defe"
  },
  "20485": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/9afe9b1270578b30146bdf95e3336ac2e02bb4e2/pagine/casi-studio/casi-studio.txt",
-  "sha256": "0c91770ce226c6664cb1072cd4f6c440348cc67edd2b07194bc0b2e61409665d"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/pagine/casi-studio/casi-studio.txt",
+  "sha256": "88a269c4027d654927b5a3c183b8232e012f3e40508cfa6c8f566963bad6aa81"
  },
  "12495": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/a7a45836db80d48a72c95089ce2d109987db27d8/pagine/home/home.txt",
@@ -176,8 +176,8 @@
   "sha256": "e7f900366204e76f2cf98e80cb202971ab7406499bdb426a7efc29bc2ff6bc88"
  },
  "20504": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/9afe9b1270578b30146bdf95e3336ac2e02bb4e2/casi-studio/ghione/page.txt",
-  "sha256": "26df517581661b3630c3f0e89108e7cc092eaaf78927de9a927aebbb6625b048"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/casi-studio/ghione/page.txt",
+  "sha256": "51aa5ac2d4b9c3f51c0da2247dcd12157e864dfa722bc382a7375d70aeb24aaf"
  },
  "20701": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/4452a5e02988307c45ca9e9bc89077ef07988a68/pagine/osservatorio-costo-per-lead/page.txt",
@@ -206,5 +206,9 @@
  "20779": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/a7a45836db80d48a72c95089ce2d109987db27d8/pagine/lead-montascale-elevatori/page.txt",
   "sha256": "8cc8421d96d333053f3474782d08bddd8e53f6b637249227a79ad7ec667546b8"
+ },
+ "20839": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/casi-studio/abracadabra/page.txt",
+  "sha256": "810fa74d989649b9fd832eacfa4fd18a0e68a3493d92d5b9596ac6d234236dad"
  }
 }
