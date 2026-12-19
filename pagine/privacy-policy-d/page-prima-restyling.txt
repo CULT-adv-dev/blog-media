@@ -1,0 +1,69 @@
+<strong>CULT adv Srl</strong>
+<strong>Ultimo aggiornamento: 22 ottobre 2026</strong>
+<h2>INFORMATIVA PRIVACY</h2>
+Ai sensi dell’art. 13 del Regolamento (UE) 2016/679.
+<h2>1. Titolare del trattamento</h2>
+Il Titolare del trattamento è <strong>CULT adv Srl</strong>, con sede legale in <strong>Via Bruno Buozzi, 24 – 00045 Genzano di Roma</strong>, <strong>P.IVA 15601511007</strong>, e-mail: <a href="mailto:info@cultadv.com"><strong>info@cultadv.com</strong></a>.
+<h2>2. Contatti per la protezione dei dati</h2>
+Per informazioni relative alla protezione dei dati personali è possibile contattare CULT adv Srl all’indirizzo e-mail <a href="mailto:info@cultadv.com"><strong>info@cultadv.com</strong></a>.
+<h2>3. Tipologia di dati trattati</h2>
+Tramite la presente landing page vengono raccolti i seguenti dati personali:
+<ul>
+ 	<li>nome e cognome;</li>
+ 	<li>numero di telefono;</li>
+ 	<li>dati di navigazione, quali indirizzo IP, orario di accesso e/o di registrazione al sito;</li>
+ 	<li>dati di localizzazione geografica, come regione, provincia o area di residenza;</li>
+ 	<li>dati derivati dalla pre-qualifica, quali registrazioni vocali o note testuali generate durante il contatto di verifica, ad esempio conferma dell’interesse e orario dell’appuntamento, se applicabile.</li>
+</ul>
+<h2>4. Finalità del trattamento e base giuridica</h2>
+<h3>a) Raccolta e gestione della richiesta</h3>
+I dati personali sono trattati da CULT adv per raccogliere e gestire la richiesta di contatto dell’utente e per trasmetterla a una società terza operante nel settore merceologico di interesse. CULT adv può verificare la completezza, l’idoneità e l’interesse effettivo dell’utente prima della trasmissione a terzi, ad esempio tramite contatto telefonico, anche automatizzato, per confermare l’interesse e fissare un orario di appuntamento.
+
+<strong>Base giuridica:</strong> esecuzione di misure precontrattuali adottate su richiesta dell’interessato, ai sensi dell’art. 6, par. 1, lett. b) GDPR.
+<h3>b) Conservazione dei dati per finalità amministrative e di business</h3>
+Successivamente alla trasmissione del contatto, CULT adv conserva i dati personali per finalità amministrative, di rendicontazione, di gestione del rapporto con i clienti e di tutela dei propri diritti.
+
+<strong>Base giuridica:</strong> legittimo interesse del Titolare, ai sensi dell’art. 6, par. 1, lett. f) GDPR, fatto salvo il diritto dell’interessato di opporsi al trattamento.
+<h3>c) Contatto da parte di società terza per finalità commerciali</h3>
+Previo consenso dell’interessato, i dati personali sono comunicati a una società terza, che li utilizzerà in qualità di titolare autonomo del trattamento per contattare l’utente con un’offerta commerciale pertinente.
+
+<strong>Base giuridica:</strong> consenso dell’interessato, ai sensi dell’art. 6, par. 1, lett. a) GDPR.
+
+Il servizio offerto tramite la presente landing page consiste esclusivamente nella possibilità di essere contattati da società terze con offerte commerciali coerenti con la richiesta. In assenza del consenso alla comunicazione dei dati, il servizio non può essere erogato.
+<h2>5. Comunicazione dei dati a terzi</h2>
+Previo consenso, i dati personali saranno comunicati a <strong>una sola società terza</strong>, selezionata tra i soggetti indicati nella Privacy Policy, che agirà quale titolare autonomo del trattamento.
+
+Tali soggetti tratteranno i dati sulla base delle rispettive informative privacy. CULT adv non determina il contenuto, le modalità né le tempistiche dei contatti effettuati dai soggetti terzi.
+
+L’elenco aggiornato delle società potenzialmente destinatarie è il seguente:
+<h3>PUBLINOVA</h3>
+<a href="https://www.iubenda.com/privacy-policy/89316571">Visualizza Privacy Policy</a>
+<h3>AEDB</h3>
+<a href="https://aedb11.com/it/privacy/">Visualizza Privacy Policy</a>
+<h3>ECOGENIA</h3>
+<a href="https://www.iubenda.com/privacy-policy/77122077">Visualizza Privacy Policy</a>
+<h3>META HOLDING SRL</h3>
+<a href="https://www.daquatech.it/privacy-policy/">Visualizza Privacy Policy</a>
+<h2>6. Categorie di soggetti destinatari</h2>
+Le società terze appartengono, a titolo esemplificativo, ai seguenti settori:
+<ul>
+ 	<li>energia e utilities;</li>
+ 	<li>telecomunicazioni;</li>
+ 	<li>servizi finanziari e assicurativi;</li>
+ 	<li>commercio e distribuzione;</li>
+ 	<li>servizi digitali e tecnologici.</li>
+</ul>
+<h2>7. Modalità di contatto</h2>
+I contatti potranno avvenire tramite:
+<ul>
+ 	<li>telefono, anche con sistemi automatizzati;</li>
+ 	<li>messaggistica, come SMS, WhatsApp e servizi analoghi.</li>
+</ul>
+<h2>8. Periodo di conservazione</h2>
+I dati personali sono conservati da CULT adv per il tempo necessario alla gestione della richiesta e, successivamente, per un periodo massimo di <strong>36 mesi</strong> per finalità amministrative, di rendicontazione, di gestione del business e di tutela dei propri diritti, salvo opposizione dell’interessato o obblighi di legge.
+<h2>9. Registro Pubblico delle Opposizioni</h2>
+Con riferimento ai contatti telefonici, l’utente è informato della possibilità di iscrivere i propri numeri al Registro Pubblico delle Opposizioni. L’iscrizione al Registro non pregiudica la liceità dei consensi prestati successivamente.
+<h2>10. Diritti dell’interessato</h2>
+L’interessato può esercitare i diritti previsti dagli artt. 15 e ss. del GDPR nei confronti di CULT adv per i trattamenti di propria competenza. Le richieste possono essere inviate a: <a href="mailto:info@cultadv.com"><strong>info@cultadv.com</strong></a>.
+
+Per i trattamenti effettuati dalle società terze che agiscono in qualità di titolari autonomi, l’esercizio dei diritti dovrà essere rivolto direttamente a tali soggetti, secondo quanto indicato nelle rispettive informative privacy.

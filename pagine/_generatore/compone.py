@@ -1,0 +1,24 @@
+import re,os,json,tema,sys
+W='/home/claude/w/home/'; OUT='/tmp/nuove/'; 
+HSF='<script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script><script>hbspt.forms.create({portalId:"7091990",formId:"ca8a185e-2fa7-4c1d-ba17-4af6124e162c",region:"na1"});</script>'
+CAL='<div class="calendly-inline-widget" data-url="https://calendly.com/giovanni-69/30min?primary_color=2cb466" style="min-width:320px;height:700px;"></div><script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>'
+LEX="#hml em{font-family:inherit;font-size:inherit;line-height:inherit}#hml{max-width:900px;margin:0 auto;padding:56px 0 90px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:17px;line-height:1.7;color:#3a403d}#hml h2,#hml h3,#hml h4{font-family:inherit;color:#000;letter-spacing:-.03em;text-transform:none}#hml h2{margin:44px 0 14px;font-size:30px;line-height:1.2;font-weight:700}#hml h3{margin:30px 0 10px;font-size:22px;line-height:1.3;font-weight:700}#hml h4{margin:24px 0 8px;font-size:18px;line-height:1.4;font-weight:700}#hml h3:empty{display:none}#hml p{padding:0;margin:0 0 16px}#hml ul,#hml ol{margin:0 0 18px;padding:0 0 0 24px}#hml li{margin:0 0 8px;line-height:1.65}#hml a{color:#000;font-weight:600;text-decoration:underline;text-decoration-color:#2cb466;text-underline-offset:4px;overflow-wrap:anywhere}#hml hr{margin:24px 0;border:0;border-top:1px solid #dfe6e2}@media(max-width:720px){#hml{padding:34px 0 60px;font-size:16px}#hml h2{font-size:25px;margin-top:34px}#hml h3{font-size:20px}}"
+ROW='[vc_row type="in_container" text_color="dark" text_align="left" top_padding="0" bottom_padding="0"][vc_column column_padding="no-extra-padding" width="1/1"][vc_column_text]'
+def fai(k):
+    c=open(W+f'page_{k}.html').read(); h=tema.patch(tema.decode(c)); slug=json.load(open(W+f'meta_{k}.json'))['slug']; coda=''
+    h=h.replace('@@HSF@@',HSF).replace('@@CAL@@',CAL); assert '@@' not in h
+    if k in('pp','cp','pd','cg'):
+        o=open(f'/tmp/old/{slug}.txt').read()
+        if k=='cg': o=re.search(r'\[vc_column_text[^\]]*\](.*)\[/vc_column_text\]',o,re.S)[1]
+        o=re.sub(r'(\[/vc_\w+\])+\s*$','',o.strip()); o=re.sub(r'(\s|&nbsp;)+$','',o)
+        o=re.sub(r'<(/?)h1\b',r'<\1h2',o); assert '[vc_' not in o and '[/vc_' not in o
+        h=h.replace('</style>',LEX+'</style>',1); coda=ROW+'<div id="hml">\n'+o+'\n</div>[/vc_column_text][/vc_column][/vc_row]'
+    if k=='bl':
+        o=open('/tmp/old/blog-cult-adv.txt').read(); n=o[o.index('[vc_row type="in_container"'):].replace('top_margin="-5%" ',''); assert 'recent_posts' not in n
+        m=n.replace('post_offset="3"','post_offset="0"'); assert m!=n
+        coda=m
+    p=tema.encode(c,h)+coda
+    os.makedirs(OUT+slug,exist_ok=True); open(OUT+slug+'/page.txt','w').write(p); open(OUT+slug+'/s.html','w').write(h+(re.sub(r'\[[^\]]*\]','',coda) if k!='bl' else ''))
+    return slug
+if __name__=='__main__':
+    for k in sys.argv[1:]: print(k,fai(k))
