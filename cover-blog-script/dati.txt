@@ -291,3 +291,31 @@
 13333|SO|Social Media/*Manager|Chi è e cosa fa nel 2026.|micro|chat|Chi è|Cosa fa
 13318|AD|Pubblicità/*su YouTube|Quando conviene e come si misura.|desk|clock|Quando conviene|Come si misura
 13288|SO|Competitors/*su LinkedIn|Come analizzarli nel 2026.|lens|users|Osserva|Confronta
+13264|SO|Facebook/*nuovo design|Che cosa cambia per le aziende nel 2026.|browser|heart|Nuova grafica|Per le aziende
+13218|LG|Lead/*Generation|Cos'è e come funziona nel 2026.|magnet|target|Contatti|Clienti
+13121|AD|Google/*AdWords|Come funziona oggi e quanto controllo cedere.|gauge|search|Automazione|Controllo
+12870|SEO|In prima pagina/*su Google|Come arrivarci nel 2026.|steps|search|Contenuti|Prima pagina
+12859|AD|Ads/*Instagram|Come generare lead qualificati nel 2026.|lead|heart|Dal feed|Al lead
+12833|SO|Spunta blu/*Facebook|Come verificare la pagina aziendale nel 2026.|shield|check|Pagina verificata|Più fiducia
+12812|SO|Stories/*Instagram|Come usarle per fidelizzare i clienti nel 2026.|mobile|play|Ogni giorno|Clienti fedeli
+12762|SO|Piano editoriale/*Facebook|Come costruirlo nel 2026.|calen|pen|Calendario|Obiettivi
+12722|SEO|SEO/*copywriting|Come incrementare le vendite del sito nel 2026.|pen|search|Testi utili|Vendite
+12676|SO|Profilo Instagram/*aziendale|Perché crearne uno nel 2026.|badge|img|Profilo|Azienda
+12595|SEO|Posizionamento/*SEO|Perché i contenuti non bastano.|puzzle|search|Contenuti|Non bastano
+12387|LG|Landing/*page|A che cosa serve e come si progetta.|browser|target|Un obiettivo|Una pagina
+11777|AD|Pubblicità/*su Google|Come farla con Google Ads.|lens|mega|Chi cerca|Ti trova
+12018|AD|Inserzioni/*Facebook|Come sono fatte e come si misurano.|board|img|Come sono fatte|Come si misurano
+11998|SO|Follower/*su Instagram|Come aumentarli nel 2026.|people|Follower|Pubblico giusto|Crescita
+11700|AD|Pubblicità/*su Facebook|Strumenti ed opportunità.|mega|gear|Strumenti|Opportunità
+11992|LG|Acquisizione/*clienti|Canali, costi e come misurarla.|funnel|euro|Canali|Costi
+11815|SO|LinkedIn/*aziendale|Come creare e gestire la pagina.|nodes|home|Creare|Gestire
+11804|TO|Aprire un/*ecommerce|Quando conviene davvero.|cart|globe|Vendita online|Quando conviene
+11570|ST|Web/*marketing|Cos'è, quali servizi comprende e come scegliere l'agenzia.|desk|chart|Servizi|Agenzia giusta
+11547|AD|Consulente/*Google Adwords|Scegli un professionista.|compass|search|Esperienza|Metodo
+11448|TO|Vendita/*online|Il conto che decide se conviene.|calc|cart|Il conto|La decisione
+11509|SO|Social media/*marketing|Che cosa comprende e come si misura.|talk|heart|Che cosa comprende|Come si misura
+11488|SEO|Posizionamento/*siti web|Cos'è e come funziona.|mapp|globe|Dove sei|Dove arrivare
+10408|CS|Social network/*Lush|Perché il brand ha lasciato i social e cosa insegna alle aziende.|talk|x|x:Addio ai social|La lezione
+10357|CO|Aprire/*un blog|Quando conviene davvero.|book|pen|Contenuti|Quando conviene
+10352|SO|Account Instagram/*business|Come ottimizzarlo.|gauge|heart|Da ottimizzare|Più contatti
+10315|PS|Colori nel/*marketing|La psicologia dei colori alla prova dei dati.|flask|drop|Percezione|Dati
