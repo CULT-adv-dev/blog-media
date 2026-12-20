@@ -2,7 +2,7 @@
 import sys,base64,io
 from playwright.sync_api import sync_playwright
 from PIL import Image
-import os;F=os.environ.get('NM','/home/claude/node_modules')+'/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-%d-normal.woff2'
+import os;F='fonts/plus-jakarta-sans-latin-%d-normal.woff2'
 b=lambda p:base64.b64encode(open(p,'rb').read()).decode()
 fonts=''.join("@font-face{font-family:PJ;font-weight:%d;src:url(data:font/woff2;base64,%s)}"%(w,b(F%w)) for w in(400,500,600,700,800))
 G,L='#2cb466','#8ec641'

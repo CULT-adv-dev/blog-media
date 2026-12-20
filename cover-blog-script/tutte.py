@@ -5,8 +5,8 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 from concurrent.futures import ThreadPoolExecutor
 KK=dict(ST='Strategia',NO='Novità',DA='Dati e misurazione',VE='Vendite',AD='Advertising',TO='Strumenti',AI='Intelligenza artificiale',LG='Lead generation',PS='Psicologia',BR='Brand',SO='Social media',CS='Casi di successo',CU='CULT adv',CO='Contenuti',SEO='SEO')
-posts={p['id']:p for p in json.load(open('posts.json'))}
-D=[l.rstrip('\n').split('|') for l in open('dati.txt') if l.strip()]
+posts={p['id']:p for p in json.load(open(os.environ.get('POSTS','posts.json')))}
+D=[l.rstrip('\n').split('|') for l in open(os.environ.get('DATI','dati.txt')) if l.strip()]
 bad=[d for d in D if len(d)!=8 or int(d[0]) not in posts or d[4] not in M or d[1] not in KK or (d[5] not in IC and (len(d[5])>8 or (d[5].isalpha() and d[5].islower())))]
 print('righe',len(D),'errate',bad)
 done={p['id'] for p in posts.values() if p['slug'] in C}
