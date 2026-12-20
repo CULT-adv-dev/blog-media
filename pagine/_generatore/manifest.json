@@ -164,20 +164,20 @@
   "sha256": "bc9e82af96ca16c513c893e968688d3fb97f3fd1b7359337660961fd82f0defe"
  },
  "20485": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/pagine/casi-studio/casi-studio.txt",
-  "sha256": "88a269c4027d654927b5a3c183b8232e012f3e40508cfa6c8f566963bad6aa81"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/pagine/casi-studio/casi-studio.txt",
+  "sha256": "bcec794dbf63967f7fd6ef6f876c931b6851006d5958c89f83d6dea2433c945f"
  },
  "12495": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/a7a45836db80d48a72c95089ce2d109987db27d8/pagine/home/home.txt",
-  "sha256": "4a3fe1817b32f85804ab60f31dcb30a03d89e88aa7614809771493f826838303"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/pagine/home/home.txt",
+  "sha256": "60b7c4d8b4ac927827df9a974f2e5beb3d4a9bc717a625fedafbb17d1bf3d444"
  },
  "20503": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/9afe9b1270578b30146bdf95e3336ac2e02bb4e2/casi-studio/baro/page.txt",
-  "sha256": "e7f900366204e76f2cf98e80cb202971ab7406499bdb426a7efc29bc2ff6bc88"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/casi-studio/baro/page.txt",
+  "sha256": "35e1f39ac7964a4c397c4b9613a1238fefcc6de3bdbd9ee57acf9862dcc52c13"
  },
  "20504": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/casi-studio/ghione/page.txt",
-  "sha256": "51aa5ac2d4b9c3f51c0da2247dcd12157e864dfa722bc382a7375d70aeb24aaf"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/casi-studio/ghione/page.txt",
+  "sha256": "1f6dec32c01d80c922d6a5424132fef468320772fecec11c8c8896bfb1ca475b"
  },
  "20701": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/4452a5e02988307c45ca9e9bc89077ef07988a68/pagine/osservatorio-costo-per-lead/page.txt",
@@ -208,7 +208,23 @@
   "sha256": "8cc8421d96d333053f3474782d08bddd8e53f6b637249227a79ad7ec667546b8"
  },
  "20839": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/e669918582d10667841abbffdc76298f4a0cb3b5/casi-studio/abracadabra/page.txt",
-  "sha256": "810fa74d989649b9fd832eacfa4fd18a0e68a3493d92d5b9596ac6d234236dad"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/casi-studio/abracadabra/page.txt",
+  "sha256": "b981553479ea5b6b8681de1d1dd08c9363c0e24ba4df7b1792465ea09c216c9c"
+ },
+ "20390": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/casi-studio/unipolsai/pagina-senza-uscite.txt",
+  "sha256": "d89d0cae4d387bb6d8e2382ece0999680621c7b31bbcdc57780a3b0794d04d00"
+ },
+ "20337": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/casi-studio/arquati/pagina-senza-uscite.txt",
+  "sha256": "848a425e23eedda844bb323e9bfcf23b6f20914bd3b52a363a8cae62438eff4c"
+ },
+ "20305": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/casi-studio/acorn/pagina-senza-uscite.txt",
+  "sha256": "c95cce2b274b5501cf73b25c0151a7d64e69610cf28f281be18f1c5a7ab32b96"
+ },
+ "9131": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/pagine/chi-siamo/pagina-senza-uscite.txt",
+  "sha256": "5166e0b7958e9a9f6bc3ba3b7cc991646370406430e1e254ed873caa7b3ac51a"
  }
 }
