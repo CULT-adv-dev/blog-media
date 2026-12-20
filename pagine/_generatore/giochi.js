@@ -9,11 +9,14 @@ function at(g,x,y,e){g.setAttribute('transform','translate('+x+' '+y+')'+(e||'')
 function btn(g,f,l){g.setAttribute('role','button');g.setAttribute('tabindex','0');if(l)g.setAttribute('aria-label',l);g.classList.add('hm-gk');g.addEventListener('click',f);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f(e)}})}
 function mix(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 function festa(s){if(RM)return;var h='',C=['#2cb466','#8ec641','#000','#fff'];for(var i=0;i<26;i++)h+='<rect class="hm-cz" x="'+(60+Math.random()*600)+'" y="'+(40+Math.random()*120)+'" width="'+(12+Math.random()*12)+'" height="10" rx="3" fill="'+C[i%4]+'" style="animation-delay:'+(Math.random()*.4).toFixed(2)+'s;--r:'+Math.round(Math.random()*500-250)+'deg"/>';var g=N(s,h);g.setAttribute('pointer-events','none');setTimeout(function(){g.remove()},2600)}
+/* Analytics: visto, iniziato, finito, contatti. Passa da Tag Manager, quindi rispetta il banner dei cookie */
+var NOMI={D:'Acchiappa il lead',E:'Il lead sei tu',F:'Trova le coppie',G:'Prendi i lead buoni',H:'Flipper',J:'Conquista la zona',K:'Giro d affari',L:'Gioco dell oca',M:'Cruciverba',N:'Via i perditempo',O:'Labirinto dei lead'};
+function conta(e,k){if(window.cultProva)return;try{window.dataLayer=window.dataLayer||[];(function(){dataLayer.push(arguments)})('event',e,{event_category:'Giochi home',event_label:NOMI[k]||k,send_to:'G-ZT983ZFPYV'})}catch(x){}}
 /* riquadro finale uguale per tutti i giochi */
 function fine(s,tit,righe,again){var B0=$(s,'.hm-gb0')||$(s,'.hm-gd0'),L0=$(s,'.hm-gl');if(B0)B0.style.display='none';L0.style.display='none';var h=rc(56,164,608,600,30,'#fff')+'<circle cx="92" cy="214" r="9" fill="#8ec641"/>'+tx(112,224,s.dataset.g==='E'?'Nuovo lead':'Partita finita',28)+tx(628,224,'adesso',26,500,'#5b6560','end')+tx(88,290,tit,40);
 righe.forEach(function(r,i){var y=356+i*56;h+=ic('check',104,y-9,32,'#2cb466')+tx(134,y,r[0],28,500,'#3a403d')+tx(628,y,r[1],28,700,'#000','end')});
 var g=N(s,h),a=document.createElementNS(NS,'a');a.setAttribute('href','https://cultadv.com/contatti/');a.setAttribute('class','hm-gk');a.innerHTML=rc(88,548,544,88,44,'#2cb466')+tx(360,603,'Voglio lead così',31,700,'#fff','middle');g.appendChild(a);
-var b=N(g,rc(88,650,544,84,42,'#fff','stroke="#000" stroke-width="3"')+tx(360,703,'Gioca ancora',29,700,'#000','middle'));btn(b,function(){g.remove();if(B0)B0.style.display='';L0.style.display='';again()},'Gioca ancora');festa(s);a.focus&&s.dataset.kb&&a.focus();return g}
+var b=N(g,rc(88,650,544,84,42,'#fff','stroke="#000" stroke-width="3"')+tx(360,703,'Gioca ancora',29,700,'#000','middle'));btn(b,function(){g.remove();if(B0)B0.style.display='';L0.style.display='';again()},'Gioca ancora');festa(s);conta('gioco_finito',s.dataset.g);a.addEventListener('click',function(){conta('gioco_contatti',s.dataset.g)});return g}
 function dire(s,t){$(s,'.hm-gl').textContent=t}
 function punti(s,t){$(s,'.hm-gp').textContent=t}
 function visibile(s){var r=s.getBoundingClientRect();return r.width>0&&r.bottom>0&&r.top<innerHeight}
@@ -155,5 +158,5 @@ function vai(z){want=V[z];if(st==='fermo')via()}
 Object.keys(V).forEach(function(z){var b=$(s,'.hm-d'+z);b.addEventListener('pointerdown',function(e){e.preventDefault();b.__p=1;vai(z)});btn(b,function(){if(b.__p){b.__p=0;return}vai(z)},{su:'Su',giu:'Giù',sx:'Sinistra',dx:'Destra'}[z])});
 F.parentNode.addEventListener('pointerdown',function(e){var m=s.getScreenCTM();if(!m||st==='fine')return;var a=(e.clientX-m.e)/m.a-X(P.c),b=(e.clientY-m.f)/m.d-Y(P.r);vai(Math.abs(a)>Math.abs(b)?a>0?'dx':'sx':b>0?'giu':'su')});
 s.addEventListener('keydown',function(e){var z={ArrowUp:'su',ArrowDown:'giu',ArrowLeft:'sx',ArrowRight:'dx'}[e.key];if(z&&st!=='fine'){e.preventDefault();vai(z)}});nuovo()};
-window.cultGiochi=function(k){var s=R.querySelector('svg[data-g="'+k+'"]');if(G[k]&&s&&!s.dataset.on){s.dataset.on=1;G[k](s)}}
+window.cultGiochi=function(k){var s=R.querySelector('svg[data-g="'+k+'"]');if(!s||s.dataset.on)return;s.dataset.on=1;conta('gioco_visto',k);if(!G[k])return;G[k](s);var ini=function(e){if(e.type==='keydown'&&!/^(Arrow|Enter| |[a-z]$)/i.test(e.key)||e.target.closest&&e.target.closest('a'))return;s.removeEventListener('click',ini,true);s.removeEventListener('keydown',ini,true);conta('gioco_iniziato',k)};s.addEventListener('click',ini,true);s.addEventListener('keydown',ini,true)}
 })();
