@@ -1,0 +1,293 @@
+20241|ST|Agenzia marketing/*digitale|Come funziona la collaborazione nei primi 90 giorni.|calen|users|Primi 90 giorni|Ruoli chiari
+20195|NO|Immagini/*Performance Max|Google ora le prende dalle tue landing page: che cosa controllare.|browser|img|Immagini dal sito|Da controllare
+20211|DA|CPM|Che cosa misura, quando conta e perché da solo non dice nulla.|gauge|CPM|Costo per mille|Da leggere col resto
+18358|VE|*Teleselling|Come costruirlo in modo conforme e misurabile nel B2B.|shield|phone|Conforme|Misurabile
+18174|ST|Marketing/*operations|I processi che riducono il tempo fra dato e decisione.|blocks|bolt|Dal dato|Alla decisione
+19359|ST|*Geomarketing|Come scegliere i territori su cui investire e misurare la resa.|mapp|star|Territori giusti|Resa misurata
+18357|VE|Vendite/*al telefono|Perché i contatti in entrata si perdono prima della chiamata.|stopw|phone|Contatto in entrata|Chiamata in tempo
+20083|ST|Analisi/*SWOT|Come si fa davvero e come si traduce in decisioni di marketing.|puzzle|check|Punti di forza|Decisioni
+17856|AD|Media/*buying|Che cos’è, come si forma il prezzo e che cosa resta da decidere.|price|euro|Il prezzo|Le tue scelte
+20107|ST|Consulenza/*marketing|Quando serve, che cosa produce e come si misura.|compass|star|Quando serve|Come si misura
+19662|AD|Agenzia/*Facebook Ads|Che cosa chiedere prima di affidare il budget.|quiz|chat|Le domande giuste|Budget protetto
+18361|ST|Audit/*marketing|Trovare il vincolo che blocca la crescita prima di aumentare il budget.|lens|eye|Trova il vincolo|Poi il budget
+19362|ST|Agenzia/*marketing B2B|Come valutarla quando il ciclo di vendita è lungo.|road|users|Ciclo lungo|Partner giusto
+19335|AD|YouTube/*Ads|Quando aggiungerli alla lead generation e come provarne l’effetto.|clap|play|Quando servono|Effetto provato
+19306|AD|Performance/*Max|Priorità dei canali, Conversion Lift e come capire dove va il budget.|nodes|bolt|Più canali|Un solo budget
+19749|ST|Generazione/*X|Chi sono, anni di nascita e perché il marketing la sottovaluta.|people|X|Chi sono|Come comprano
+19743|ST|Digital/*strategist|Che cosa fa e quando un’azienda ne ha davvero bisogno.|compass|flag|Visione|Priorità
+19740|TO|Software/*CRM|Come scegliere quello che restituisce il dato alle campagne.|rack|users|Dati ordinati|Campagne migliori
+19768|ST|Baby/*boomer|Chi sono, anni di nascita e quanto valgono davvero per le aziende.|people|Boomer|Chi sono|Quanto valgono
+19705|ST|Agenzia di/*comunicazione|O agenzia di performance: quale serve a chi deve portare lead.|scale|mega|Comunicazione|Performance
+19717|ST|*Generazioni|Nomi, anni di nascita e che cosa cambia per chi vende.|steps|users|Nomi e anni|Come comprano
+19725|ST|*Millennials|Chi sono, anni di nascita e come comprano oggi.|mobile|users|Tra 30 e 45 anni|Come comprano
+19657|AI|AI/*Overview|Che cosa cambia per il traffico organico di un’azienda B2B.|lens|spark|Risposta AI|Traffico organico
+19522|ST|Agenzia di/*marketing|Come scegliere senza farsi guidare dal preventivo.|scale|euro|Non solo prezzo|Valore reale
+18353|ST|Target/*audience|Come definirla, misurarne la dimensione e verificarla nel CRM.|nodes|target|Da definire|Da verificare
+18354|ST|Nicchie/*di mercato|I tre numeri da misurare prima di investire.|donut|3|Tre numeri|Poi si investe
+19641|ST|Consulente/*marketing|Quando conviene rispetto a un ufficio interno o a un’agenzia.|key|user|Interno o esterno|La scelta giusta
+19573|DA|Customer/*lifetime value|Come stimarlo quando i dati storici sono pochi.|coins|heart|Valore nel tempo|Stima prudente
+19574|LG|Email/*marketing|Come usarlo per qualificare i lead, non per fare volume.|mail|user|Qualificare|Non fare volume
+19530|DA|Google/*Analytics 4|I quattro report che servono davvero a chi deve portare lead.|board|4|Quattro report|Più chiarezza
+19542|VE|Funnel/*di vendita|I tassi di passaggio da misurare fra lead e cliente.|funnel|pct|Dal lead|Al cliente
+19553|AD|Quanto costa/*Google Ads|Come si costruisce il budget partendo dai lead che servono.|calc|euro|Quanti lead|Quale budget
+19558|DA|Ricerche/*di mercato|Come usarle senza farsi ingannare dai panel.|flask|chart|Metodo|Campione
+19479|PS|Bias/*cognitivi|Quali contano davvero nelle decisioni d’acquisto B2B.|brain|eye|Percezione|Decisione
+19323|TO|Web/*agency|Che cosa fa, quanto costa e quando serve davvero all’azienda.|desk|globe|Che cosa fa|Quando serve
+19376|ST|Buyer/*persona|Come costruirla con i dati del CRM invece che con le ipotesi.|badge|user|Dati del CRM|Non ipotesi
+19392|TO|Google/*Tag Manager|Come usarlo per tracciare i lead senza perdere dati.|price|gear|Tag ordinati|Dati completi
+19399|BR|Brand/*identity|Quanto incide davvero sul costo per lead.|pen|star|Identità|Costo per lead
+19408|AD|Consulenza/*Google Ads|Che cosa deve produrre e come si misura.|board|target|Che cosa produce|Come si misura
+19447|DA|CPL|Che cos’è, come si calcola e perché da solo non decide niente.|calc|CPL|Costo per lead|E la qualità?
+19312|ST|Servizi/*web marketing|Quali servono davvero a chi vuole generare lead.|blocks|globe|Quelli utili|Più lead
+19178|ST|Budget/*marketing|Come costruirlo per il 2027 senza smontarlo a marzo.|coins|euro|Piano 2027|Budget solido
+19235|AD|*Remarketing|Quanto pubblico hai davvero e quante volte puoi parlargli.|magnet|eye|Chi ti conosce|Quante volte
+19287|AD|Inserzioni/*Facebook|Formati, obiettivi e come farle generare lead.|mobile|img|Formati|Obiettivi
+19203|ST|Pianificazione/*marketing 2027|Le domande da farsi prima di decidere il piano.|calen|flag|Prima le domande|Poi il piano
+19251|ST|Agenzia/*web marketing|Che cosa verificare prima di firmare.|pen|check|Da verificare|Poi la firma
+19257|DA|ROAS|Come si calcola, perché da solo non basta e quando usarlo.|gauge|ROAS|Ricavi|Spesa
+19127|ST|Ufficio/*marketing|Quali decisioni tenere dentro e che cosa affidare fuori.|puzzle|home|Dentro|Fuori
+19152|AI|AI/*marketing|Che cosa decidono gli agenti e dove serve ancora una persona.|robot|user|Agenti AI|Persone
+18903|PS|Social/*proof|Come funziona e quando aumenta davvero le conversioni.|talk|star|Altri lo scelgono|Allora mi fido
+19089|ST|Comunicazione/*integrata|Non è un problema di coerenza, è di governance.|puzzle|chat|Più canali|Una regia
+19095|ST|Growth/*marketing|Come si costruisce un sistema di crescita misurabile.|steps|up|Esperimenti|Crescita
+18221|LG|Marketing/*conversazionale|Quando il chatbot aiuta la lead generation e quando la complica.|talk|chat|Conversazione|Qualifica
+19035|AI|AI/*advertising|Dove aiuta nella produzione creativa e dove peggiora.|bulb|spark|Dove aiuta|Dove peggiora
+17933|ST|Local/*marketing|Come definire l’area e generare lead qualificati.|shop|pin|Area definita|Lead vicini
+18974|VE|Follow up/*dopo la fiera|Come trasformare i contatti raccolti in opportunità.|badge|mail|Contatti raccolti|Opportunità
+19003|DA|Modelli di/*attribuzione|Che cosa misurano e che cosa l’AI search rende invisibile.|chain|eye|Il percorso|Il merito
+18979|LG|Settori/*regolamentati|Lead generation in energia, finanza e sanità.|shield|check|Regole|Lead validi
+18901|PS|Domanda/*latente|Perché il 95% dei tuoi futuri clienti oggi non sta comprando.|donut|95%|Oggi non compra|Domani sì
+18220|DA|Server-side/*tracking|Quando serve davvero e che cosa cambia nelle campagne.|rack|lock|Dal server|Dati più solidi
+18934|DA|Tasso di/*conversione|Benchmark delle landing page per settore e come leggerli.|gauge|pct|Benchmark|Il tuo settore
+18216|AD|Quando usare/*TikTok Ads|I criteri per decidere se il canale serve all’acquisizione.|mobile|play|Il canale serve?|I criteri
+18977|ST|Generazione/*Z|Chi sono e come conquistare i nativi digitali.|people|Gen Z|Nativi digitali|Come parlargli
+18213|DA|CRM e campagne/*pubblicitarie|Il contratto dati che rende misurabile l’investimento.|chain|users|CRM|Campagne
+18284|LG|Lead/*non in target|Come ridurli senza tagliare il volume delle campagne.|funnel|target|Filtro giusto|Volume salvo
+18365|AD|Meta Ads/*nel B2B|Quando conviene e come impostare le campagne.|desk|users|Quando conviene|Come impostarle
+18266|AD|Audit/*Meta Ads|Come individuare gli sprechi che abbassano qualità dei lead e ROI.|lens|euro|Sprechi trovati|Lead migliori
+18264|AD|Audit/*Google Ads|La checklist per capire dove stai perdendo budget e lead.|quiz|search|Checklist|Budget salvo
+18819|LG|Lead nurturing/*B2B|Come gestire i contatti che oggi non sono pronti a comprare.|drop|heart|Non ancora pronti|Da coltivare
+18843|LG|Lead falsi/*e spam|Come bloccarli nei form senza perdere contatti veri.|lead|shield|x:Spam|Contatti veri
+18738|DA|Statistiche/*lead generation|I dati italiani che contano davvero.|donut|chart|Dati italiani|Che contano
+18764|AD|LinkedIn Ads/*per il B2B|Quando vale il costo per lead più alto.|scale|user|Costo più alto|Lead di valore
+18754|LG|Black Friday/*lead generation|Conviene davvero a chi vende servizi?|price|pct|Sconti|Servizi
+18078|AD|Creative/*fatigue|Come riconoscerla su Meta Ads e quando cambiare creatività.|pen|clock|Creatività stanca|Da rinnovare
+17873|DA|KPI per lead/*di qualità|Il cruscotto che collega campagne, CRM e vendite.|gauge|star|Campagne e CRM|Vendite
+18684|ST|Promuovere un/*evento aziendale|Piano, canali e metriche per le iscrizioni.|mega|cal|Il piano|Le iscrizioni
+18697|AI|Il brand nelle/*risposte AI|Come misurarne la visibilità e migliorarla.|talk|spark|Visibilità|Citazioni
+18707|DA|Quanti lead/*servono|Il calcolo a ritroso dall’obiettivo di fatturato.|calc|user|Fatturato|Lead necessari
+18635|AD|Lead generation/*su TikTok|Come usare i moduli istantanei senza abbassare la qualità dei lead.|lead|play|Modulo istantaneo|Qualità alta
+18678|VE|Preventivo/*che converte|Struttura e leve per aumentare il tasso di chiusura.|pen|euro|Struttura|Chiusura
+18360|VE|Fissare un/*appuntamento|Come generare meeting commerciali qualificati.|calen|phone|Contatto|Meeting
+17916|AD|Google Ads/*nel B2B|Quando è un canale di crescita e quando no.|browser|search|Quando sì|x:Quando no
+18627|ST|Brief/*per l’agenzia|Il modello e le informazioni da non dimenticare.|quiz|pen|Il modello|Tutto scritto
+18604|AD|Meta/*Andromeda|Cosa cambia per le creatività delle campagne lead generation.|abtest|img|Più varianti|Meno copie
+18569|ST|Formazione/*marketing|Quando conviene in azienda e come misurarne l’impatto.|book|bulb|Competenze|Impatto
+18570|AD|CPA target su/*Google Ads|Come impostarlo per lead di qualità.|flagr|target|Target CPA|Lead di qualità
+18285|AD|Moduli istantanei/*Meta Ads|Come costruirli per generare lead lavorabili.|lead|user|Domande giuste|Lead lavorabili
+18534|DA|Test A¦B/*landing page|Come impostarli perché i risultati siano affidabili.|abtest|pct|Un’ipotesi|Dati affidabili
+18362|LG|Sistema lead/*generation B2B|Come costruirlo per generare opportunità, non solo contatti.|blocks|star|Non solo contatti|Opportunità
+18520|LG|Webinar/*per il B2B|Come progettarli per generare opportunità, non solo iscritti.|clap|mic|Iscritti|Opportunità
+18486|LG|Lead generation/*in fiera|Come trasformare i contatti raccolti in una pipeline misurabile.|badge|users|Contatti|Pipeline
+18363|VE|*Robocall|Cosa sono e perché vanno valutate con attenzione.|robot|phone|Cosa sono|I rischi
+18349|VE|Outbound/*call center|Come progettare un processo che genera opportunità misurabili.|road|phone|Processo|Opportunità
+18348|LG|Checklist/*lead generation|Cosa controllare prima di giudicare una campagna.|quiz|check|Da controllare|Poi si giudica
+18288|AD|Conversioni/*offline|Guida pratica per importarle in Google Ads e ottimizzare sulla qualità.|chain|euro|Vendita offline|Dato online
+18271|AI|AI per/*generare lead|Dove crea vantaggio operativo e dove viene sopravvalutata.|magnet|spark|Vantaggio|Limiti
+18258|AD|Conversion API/*Meta Ads|Quando serve davvero e come usarla per la lead generation.|nodes|link|Dal server|A Meta
+17843|LG|Errori nelle/*landing page|Quelli che abbassano conversioni e qualità dei lead.|browser|x|x:Da evitare|Più conversioni
+18176|ST|Performance/*marketing|Come trasformare campagne e dati in crescita misurabile.|board|up|Campagne e dati|Crescita
+18212|LG|Lead scoring/*per PMI|Come capire quali contatti hanno davvero valore commerciale.|medal|1|Punteggio|Priorità
+18207|LG|Demand/*gen|Generare domanda e collegarla alla lead generation.|bulb|users|Domanda|Lead
+18152|ST|Allocazione/*budget|Come distribuire gli investimenti senza sprecare crescita.|donut|euro|Distribuire|Non sprecare
+18081|AD|Meta/*Advantage+|Come usare l’automazione senza perdere controllo strategico.|robot|bolt|Automazione|Controllo
+18177|DA|KPI/*marketing|Quali misurare per capire se il marketing sta creando valore.|gauge|KPI|Pochi e chiari|Valore
+18181|DA|Formula/*ROI|Come calcolare il ritorno senza leggere male i numeri.|calc|ROI|Guadagno|Investimento
+18171|AI|AI/*search|Come rendere un articolo più chiaro, citabile e utile.|lens|chat|Chiaro|Citabile
+18155|AD|Analisi/*competitor ads|Cosa osservare davvero nelle campagne dei concorrenti.|lens|flag|Osservare|Non copiare
+18160|CS|Case study/*marketing|Come raccontare risultati senza autocelebrazione.|book|chart|Risultati|Metodo
+18090|LG|WhatsApp/*nel B2B|Come usarlo nella lead generation fra aziende.|mobile|chat|Messaggio|Trattativa
+18132|DA|Cohort/*analysis|Come leggere i lead per gruppi e nel tempo.|steps|clock|Gruppi|Tempo
+18110|LG|Lead o/*prospect?|Che differenza c’è e perché conta.|scale|user|Lead|Prospect
+18108|VE|Speed/*to lead|Perché il tempo di risposta cambia il valore delle campagne.|stopw|bolt|Risposta rapida|Più valore
+18006|LG|Domande/*nei form|Come qualificare senza abbassare troppo le conversioni.|quiz|user|Qualificare|Convertire
+17977|AD|Value-based/*bidding|Quando usarlo in Google Ads e quali dati servono.|coins|up|Valore del lead|Offerta giusta
+18069|SO|TikTok come/*motore di ricerca|Che cosa cambia per ads, contenuti e lead generation.|mobile|search|Si cerca qui|Nuovi contenuti
+17982|AD|Qualità lead/*su Meta Ads|Come ottimizzare oltre il CPL.|medal|star|Oltre il CPL|Più qualità
+18000|LG|Message/*match|Perché la coerenza tra annuncio e landing page cambia le conversioni.|puzzle|link|Annuncio|Landing page
+18056|CU|Meta Badged/*Partner|CULT adv ottiene il riconoscimento.|medal|check|CULT adv|Riconoscimento
+18002|LG|Il prezzo in/*landing page|Conviene mostrarlo? I criteri per decidere.|price|eye|Mostrarlo?|I criteri
+18004|DA|Call/*tracking|Come misurare telefonate, qualità e vendite delle campagne.|mobile|phone|Telefonate|Vendite
+18008|AD|AI Max in/*Google Ads|Opportunità, limiti e controlli da presidiare.|robot|search|Opportunità|Controlli
+17983|AD|Conversioni offline/*in Meta Ads|Come collegare campagne e risultati commerciali.|nodes|euro|Campagne|Risultati
+17990|DA|*Micro-conversioni|Quali tracciare e quali ignorare.|drop|check|Da tracciare|x:Da ignorare
+17911|LG|Primi/*risultati|Quanto tempo serve nella lead generation?|stopw|chart|Quanto tempo|Che cosa aspettarsi
+17959|LG|Quiz per la/*lead generation|Quando aumenta conversione e qualità del dato.|quiz|bulb|Interattivo|Dato migliore
+17976|DA|Pipeline/*velocity|La velocità con cui i lead diventano opportunità.|flagr|bolt|Velocità|Opportunità
+17944|AD|Lookalike/*audience|Nel 2026 funzionano ancora in Meta Ads?|people|2026|Pubblico simile|Funziona ancora?
+17936|LG|Servizi ad/*alto ticket|Cosa cambia rispetto ai funnel più semplici.|key|euro|Più valore|Più fiducia
+17924|CS|Storia/*Ferrari|Tappe, strategia e mito.|flagr|flag|Strategia|Mito
+17913|VE|Tempo di/*ricontatto|Perché spesso il problema non è il marketing ma il follow-up.|stopw|user|Follow-up|In tempo
+17903|NO|Novità/*Google Ads 2026|Aggiornamenti per performance e misurazione.|calen|search|Performance|Misurazione
+17900|NO|Novità/*Meta Ads 2026|Cosa cambia per campagne, lead e creatività.|mega|spark|Campagne|Creatività
+17883|ST|Proposta/*di valore|Cosa convince davvero.|key|star|Promessa chiara|Motivo vero
+17885|DA|Privacy e/*misurazione|Misurare le conversioni senza perdere controllo su dati e consenso.|shield|lock|Consenso|Misurazione
+17854|CS|Storia/*Apple|Come nasce un impero.|desk|spark|Le origini|L’impero
+17865|TO|Corsi di/*dizione online|Quali sono i migliori.|micro|book|Voce|Pratica
+17858|AD|Scegliere/*un’agenzia Meta Ads|Criteri pratici per evitare un partner sbagliato.|compass|check|Criteri pratici|Partner giusto
+17844|LG|Lead generation/*con l’agenzia|Come ottimizzarla lavorando insieme.|chain|users|Insieme|Più risultati
+17787|LG|Scegliere/*un’agenzia|Come valutare chi si occupa di lead generation.|scale|check|Confronto|Scelta
+17789|CS|Il caso/*Amazon|Cosa insegna davvero.|box|star|Il caso|La lezione
+17694|AI|Statistiche/*ChatGPT|I numeri che contano.|board|chat|Numeri|Che cosa dicono
+17654|AI|Azienda su/*ChatGPT|Opportunità e limiti.|talk|home|Opportunità|Limiti
+17773|CS|Il caso/*Harley-Davidson|Storia di successo.|wheel|star|Il marchio|La community
+17756|AI|Statistiche/*Siri 2026|I numeri dell’assistente vocale.|micro|chat|Voce|Numeri
+17741|LG|Lead/*magnet|Cos’è e come implementarlo.|magnet|book|Contenuto utile|Nuovo lead
+17730|TO|Calcolatore/*CPA e CPL|Calcola il costo per lead ideale.|calc|pct|Inserisci i dati|Costo ideale
+17696|CS|Il caso/*Netflix|Storia di successo: cosa insegna.|desk|play|Il caso|La lezione
+17698|AD|Budget per/*Google Ads|Quanto ne serve davvero?|coins|search|Quanto serve|Per quali obiettivi
+17673|DA|CAC|Cos’è e come usarlo per crescere.|scale|euro|Costo cliente|Crescita
+17650|AI|GEO|Che cos’è la Generative Engine Optimization.|nodes|spark|Motori generativi|Essere citati
+17649|DA|Costo per lead/*qualificato|Come capire se una campagna è davvero sostenibile.|price|user|Qualificato|Sostenibile
+17636|SO|Statistiche/*TikTok 2026|I numeri che contano davvero.|donut|play|Utenti|Tendenze
+17634|DA|Statistiche/*Google 2026|Gli utenti in numeri.|lens|chart|Utenti|Numeri
+17632|SO|Utenti/*Facebook 2026|Quanti sono e come leggere i dati.|people|Utenti|Quanti sono|Come leggerli
+17630|DA|Tracciamento/*conversioni|Come impostarlo bene.|road|target|Dal clic|Alla conversione
+17615|DA|KPI per/*l’advertising|Quali misurano davvero.|board|eye|Quelli utili|x:Quelli inutili
+17598|AD|Search o/*Performance Max|Due tipi di campagna a confronto.|abtest|search|Search|Performance Max
+17596|LG|Clienti B2B:/*7 canali|I migliori per l’acquisizione.|nodes|7|Sette canali|Nuovi clienti
+17567|SO|Campagne social:/*9 errori|Quelli da evitare.|mega|9|x:Da evitare|Campagne migliori
+17565|ST|Agenzia/*performance|Come sceglierla.|medal|up|Metodo|Risultati
+17561|DA|Costo acquisizione/*clienti|Come si calcola.|calc|users|Spesa|Nuovi clienti
+17559|LG|Funnel di/*acquisizione|Come strutturarlo per i nuovi clienti.|funnel|users|Struttura|Clienti
+17547|AD|Audit/*campagne|Nelle campagne digitali, cosa conta.|lens|target|Verifica|Cosa conta
+17545|DA|Ridurre il/*CPA|Come abbassare il costo per acquisizione.|steps|euro|Meno costi|Stessa qualità
+17533|AD|Quanto tempo/*serve?|Quando si vedono i risultati delle campagne.|stopw|up|Campagna attiva|Risultati
+17522|AD|Quanto investire/*in pubblicità|Come decidere la cifra giusta.|coins|mega|Obiettivi|Cifra giusta
+17520|DA|Costo medio/*dei lead|Per settore, in Italia.|mapp|euro|In Italia|Per settore
+17490|DA|Report/*campagne ADV|Come leggerli senza errori.|board|search|Leggere|Decidere
+17485|DA|9 KPI/*essenziali|Per i marketing manager.|medal|9|Nove indicatori|Più controllo
+17452|TO|Landing page/*o sito vetrina?|Cosa conviene.|abtest|home|Landing page|Sito vetrina
+17435|LG|Creare/*domanda reale|Come farlo con la lead generation.|bulb|heart|Interesse vero|Domanda reale
+17433|LG|Qualità/*dei lead|Come migliorarla.|flask|user|Analisi|Più qualità
+17431|AD|Facebook Ads/*o Google Ads?|Cosa conviene.|scale|target|Facebook Ads|Google Ads
+17421|LG|Il futuro della/*lead generation|Come sta cambiando.|ball|spark|Che cosa cambia|Come prepararsi
+17414|ST|Esternalizzare/*il marketing|Quando farlo.|box|up|Quando|Che cosa
+17406|ST|Marketing in/*outsourcing|Per le PMI: quando conviene.|puzzle|users|PMI|Team esterno
+17393|ST|Strategia/*digitale|Come crearne una efficace.|road|flag|Percorso|Obiettivo
+17391|ST|Strategia digitale/*per PMI|Quella che porta risultati.|compass|up|PMI|Risultati
+17389|DA|Aumentare le/*conversioni|Come migliorare il tasso.|steps|pct|Tasso attuale|Tasso migliore
+17376|DA|Consulenza/*CRO|Conversion rate optimization: perché farla.|flask|pct|Test|Conversioni
+17369|LG|Perché i lead/*non convertono|Le cause e dove guardare.|funnel|x|Le cause|I rimedi
+17366|AD|Agenzia/*TikTok|Come sceglierla e cosa chiederle.|clap|chat|Cosa chiedere|Come scegliere
+17349|AD|Quanto costa/*Facebook Ads|Il costo della pubblicità su Facebook.|price|mega|Quanto costa|Da che dipende
+17332|VE|Leads:/*da contatti a clienti|Come trasformarli.|key|users|Contatto|Cliente
+17307|AD|Ottimizzare/*Google Ads|Come migliorare le campagne.|gauge|search|Da ottimizzare|Più resa
+17305|AD|Agenzia/*Google Ads|Per le aziende: come sceglierla.|medal|search|Competenze|Trasparenza
+17289|LG|Lead con la/*gamification|Come generare lead qualificati.|quiz|star|Gioco|Lead qualificati
+17287|LG|Agenzia lead/*generation B2B|Come sceglierla.|compass|users|B2B|Scelta giusta
+17234|AD|Facebook lead/*generation Q5|Più lead di qualità grazie all’AI di Meta.|calen|bolt|Q5 2025|AI di Meta
+17222|CS|Caso studio/*UnipolSai|Lead generation su Meta.|shield|home|Caso studio|Lead generation
+17203|AD|Fine delle/*clic to call?|Che cosa succede agli annunci di chiamata.|mobile|phone|Che cosa cambia|Alternative
+17198|VE|Clic/*to call|Guida per call center: strategie, vantaggi e KPI.|browser|phone|Un clic|Una chiamata
+17184|PS|Neuromarketing:/*6 teorie|Applicate alla lead generation.|brain|6|Sei teorie|Più lead
+17176|LG|Lead per/*depuratori|Come generarli nel settore dell’acqua.|drop|home|Acqua|Nuovi lead
+17164|LG|Glossario/*lead generation|I termini da conoscere.|book|search|Termini|Definizioni
+17153|CU|Innovation Hub/*AIDI|L’inaugurazione.|bulb|flag|Inaugurazione|Innovazione
+17145|PS|*Neuromarketing|Cos’è e come funziona.|brain|heart|Emozione|Scelta
+17123|LG|Ottimizzare/*il funnel|Per massimizzare i lead.|funnel|up|Meno dispersione|Più lead
+17116|TO|Software/*lead generation|I migliori strumenti nel 2026.|desk|gear|Strumenti|Confronto
+17105|PS|Le armi della/*persuasione|Come influenzano le decisioni.|brain|bolt|Principi|Decisioni
+17093|TO|Automazione/*lead generation|I tools essenziali.|robot|gear|Tools|Meno lavoro manuale
+17003|SO|Durata dei/*video social|Quanti secondi servono davvero.|stopw|play|Secondi|Attenzione
+16977|LG|Strategie di/*lead generation|Le migliori pratiche.|compass|bulb|Strategie|Buone pratiche
+16955|PS|Negative/*social proof|L’errore che riduce le conversioni.|talk|x|x:L’errore|La correzione
+16942|LG|Campagna di/*lead generation|La guida definitiva.|mega|users|Guida|Passo dopo passo
+16922|AI|Immagini/*con ChatGPT|Come generarle.|pen|img|Descrivi|Genera
+16898|TO|Landbot|Come generare lead profilati con il chatbot.|robot|chat|Chatbot|Lead profilati
+16892|ST|Agenzia/*pubblicitaria|Come sceglierla e valutarla.|mega|star|Come sceglierla|Come valutarla
+16882|CU|CULT adv/*e AIDI|Una nuova collaborazione fra imprese.|chain|star|CULT adv|AIDI
+16871|LG|Lead per/*call center|I numeri che contano.|gauge|phone|Numeri|Chiamate
+16830|VE|Obiezioni/*nella vendita|Come si gestiscono davvero.|talk|shield|Obiezione|Risposta
+16827|LG|B2B:/*3 errori|Da evitare nella lead generation.|flask|3|x:Da evitare|Da fare
+16816|CU|Sentieri invisibili:/*via Sacra|Il secondo podcast.|mapp|mic|Podcast|Via Sacra
+16796|CU|Sentieri/*invisibili|Il podcast prodotto da CULT adv.|micro|pin|Podcast|Castelli Romani
+16704|LG|Lead Generation/*Agency|Strategie avanzate per acquisire contatti.|nodes|bolt|Strategie|Contatti
+16692|BR|Brand/*reputation|La chiave del successo aziendale.|shield|star|Fiducia|Reputazione
+16674|ST|Partnership con/*un’agenzia|I vantaggi del performance marketing.|puzzle|star|Partnership|Vantaggi
+16663|CO|Contenuti/*originali|Il loro potere nel social media marketing.|pen|spark|Idee proprie|Più valore
+16642|DA|GA4: il/*passaggio|Da Universal Analytics a Google Analytics 4.|board|clock|Prima|Dopo
+16636|CO|Video/*aziendali|Uno strumento per far crescere il business.|clap|home|Racconto|Crescita
+16620|DA|Insight|Che cosa significa e come si usa nel marketing.|bulb|eye|Dal dato|All’idea
+16609|ST|Performance marketing/*win win|Un modello di business.|scale|heart|Azienda|Agenzia
+16553|SO|Social media/*più famosi|Quali sono e i trend.|nodes|heart|Piattaforme|Trend
+16538|AD|Native/*advertising|Che cosa compri davvero e come si misura.|browser|eye|Nel contenuto|Misurabile
+15486|SO|Piano editoriale/*Instagram|Come crearne uno.|calen|img|Calendario|Contenuti
+15427|AD|Google/*AdSense|Cos’è e come funziona.|coins|globe|Annunci|Ricavi
+15405|CO|User Generated/*Content|Cos’è e come usarlo.|people|UGC|Creato dagli utenti|Più credibile
+15330|AD|Annunci/*Gmail|Come funzionano e cosa cambia.|mail|star|Nella posta|Cosa cambia
+15368|CO|*Storytelling|Cos’è e come si fa.|book|heart|Racconto|Emozione
+15349|CO|Content/*creator|Chi è, cosa fa e quando serve a un’azienda.|clap|user|Chi è|Quando serve
+15264|LG|Lead generation/*telefonia|Strategie efficaci e consigli.|mobile|bolt|Strategie|Consigli
+15230|TO|Facebook/*Business Manager|Account, persone e livelli di autorizzazione.|key|gear|Persone|Autorizzazioni
+15211|AD|Google Ads per/*attività locali|Come portare clienti in zona.|shop|search|In zona|Nuovi clienti
+15154|AD|Pubblicità/*su Instagram|Che cosa si compra e quanto costa.|mobile|heart|Che cosa compri|Quanto costa
+15132|AD|Campagne/*Shopping|Modalità e vantaggi su Google.|cart|search|Prodotti|Vantaggi
+15095|SO|TikTok per/*l’ecommerce|Come e perché utilizzarlo.|cart|play|Video|Vendite
+15070|TO|CRM|Software o strategia di business?|puzzle|user|Software|Strategia
+15056|ST|Customer/*journey|Dalla mappa ai numeri che contano.|road|heart|La mappa|I numeri
+15000|LG|Lead/*nurturing|Cos’è e come si fa.|mail|heart|Relazione|Fiducia
+14998|TO|Hotjar|Analizza il comportamento degli utenti sul sito.|browser|eye|Comportamento|Miglioramenti
+14963|SO|Social/*network|Quali sono e come scegliere quelli su cui investire.|donut|heart|Quali sono|Dove investire
+14937|SO|Instagram/*Insight|Cosa sono e quali metriche contano davvero.|mobile|chart|Metriche|Che contano
+14921|TO|HubSpot|Che cosa fa, quanto costa e quando conviene.|nodes|gear|Che cosa fa|Quando conviene
+14887|ST|Generazione/*Z|Chi sono e come conquistare i nativi digitali.|mobile|heart|Nativi digitali|Cosa chiedono
+14865|AD|Pixel/*Facebook|Che cosa misura e che cosa non vede.|lens|bolt|Che cosa misura|x:Che cosa perde
+14833|SO|Instagram/*Reel|Come funzionano e come usarli in azienda.|clap|heart|Video brevi|In azienda
+14805|SEO|Link/*building|Cosa funziona e cosa Google considera spam.|chain|check|Cosa funziona|x:Spam
+14774|AD|Affiliate/*marketing|Che cos’è e quando conviene a un’azienda.|nodes|pct|Affiliati|Commissioni
+14754|SEO|Google/*Dorks|Cosa sono e come funzionano.|lens|lock|Ricerca avanzata|Operatori
+14712|ST|Growth/*hacker|Chi è e cosa fa in azienda.|flask|up|Esperimenti|Crescita
+14650|LG|Lead/*magnet|Cos’è e perché funziona.|magnet|heart|Attrae|Converte
+14632|ST|Buyer/*personas|Il test delle tre decisioni.|badge|3|Tre decisioni|Target giusto
+14622|SO|Shopping su/*WhatsApp|Il tasto: cos’è e come funziona.|cart|chat|Catalogo|Messaggio
+14573|CO|Content/*marketing|Che cosa produce davvero.|pen|book|Contenuti|Risultati
+14563|DA|CTR|Che cosa misura, come si calcola e come si legge.|gauge|CTR|Clic|Impression
+14552|DA|Cosa sono/*i KPI|E quali scegliere nel 2026.|quiz|chart|Cosa sono|Quali scegliere
+14544|ST|Vantaggio/*competitivo|Come capire se esiste davvero.|steps|star|Diverso|Difendibile
+14526|AD|*Retargeting|Cos’è, come funziona e quando conviene.|flagr|eye|Di nuovo davanti|Al momento giusto
+14499|ST|5 Forze/*di Porter|Cosa dicono sul costo di acquisizione.|nodes|5|Cinque forze|Costo cliente
+14483|ST|Posizionamento/*marketing|Come si verifica nei dati.|mapp|flag|Dove sei|I dati
+14456|ST|Business/*Model Canvas|Fatti, ipotesi e decisioni.|blocks|bulb|Fatti e ipotesi|Decisioni
+14411|SO|Social media/*strategist|Che cosa fa e quando conviene a un’azienda.|badge|heart|Che cosa fa|Quando conviene
+14360|ST|Funnel/*marketing|Le fasi, i numeri e dove si ferma la domanda.|funnel|chart|Le fasi|I numeri
+14348|SEO|*Backlink|Che cosa sono e quanto valgono davvero.|chain|globe|Che cosa sono|Quanto valgono
+14336|SEO|Consulenza/*SEO|Quando serve e come si valuta.|lens|up|Quando serve|Come si valuta
+14311|TO|ManyChat|Come funziona e fin dove arriva.|talk|gear|Automazioni|Limiti
+14218|TO|Web agency:/*5 motivi|Per affidarle la tua presenza digitale.|desk|5|Cinque motivi|Professionisti
+14128|ST|Digital/*marketing|Quali canali meritano budget.|donut|globe|Canali|Budget
+14070|AD|TikTok/*Ads|Quando conviene e quanto costa.|coins|play|Quando conviene|Quanto costa
+14088|LG|LinkedIn lead/*generation|Dal modulo compilato alla trattativa.|lead|users|Modulo|Trattativa
+14019|SO|Instagram/*business|Che cosa cambia e quando conviene passare.|shop|heart|Che cosa cambia|Quando passare
+13969|CU|Facebook/*Marketing Partner|CULT adv lo è ufficialmente.|medal|star|CULT adv|Partner
+13884|AD|Inserzioni/*Instagram|Formati, posizionamenti e come farle convertire.|abtest|heart|Formati|Conversioni
+13864|AD|Google Ads/*Discovery|Cosa le ha sostituite e cosa cambia.|compass|search|Prima|Adesso
+13841|SO|Facebook/*Shops|Il social commerce per le PMI.|shop|cart|Vetrina social|PMI
+13821|SO|WhatsApp/*Business|Cos’è e come può servire alla tua azienda.|talk|phone|Clienti|Azienda
+13804|SO|Influencer/*marketing|Quando conviene davvero.|micro|heart|Il creator|Il pubblico
+13781|BR|Personal/*branding|Esempi di successo.|badge|star|Esempi|Reputazione
+13759|SEO|Local/*SEO|Come funziona e quando conviene davvero.|mapp|search|Vicino a te|In evidenza
+13692|SO|Postare/*su Facebook|Quali post meritano budget.|pen|heart|Post migliori|Budget
+13697|TO|Chatbot:/*significato|Tre oggetti sotto una parola sola.|robot|3|Tre oggetti|Una parola
+13664|SO|Profilo/*LinkedIn|10 best practice per ottimizzarlo.|badge|10|Profilo chiaro|Più visibile
+13579|ST|Inbound/*marketing|Quando conviene e come si misura.|magnet|star|Attrarre|Misurare
+13403|TO|Creazione/*sito web|Perché è fondamentale per la tua azienda.|browser|home|Online|Sempre aperto
+13522|CO|*Newsletter|Cosa decide se arriva e se converte.|mail|check|Arriva|Converte
+13485|SO|Statistiche/*social|Quali numeri contano davvero.|board|heart|Numeri|Che contano
+13433|AD|Pubblicità/*sul web|Dove investire e come misurarlo.|desk|mega|Dove investire|Come misurare
+13411|AD|Pubblicità/*Facebook|4 errori da evitare per ottenere di più.|mega|4|x:Quattro errori|Più risultati
+13382|SO|LinkedIn/*aziendale|Come funziona davvero il profilo.|desk|home|Pagina aziendale|Contatti
+13354|SEO|Google/*My Business|Come funziona e come ottimizzarlo nel 2026.|shop|star|Scheda completa|Più visite
+13333|SO|Social Media/*Manager|Chi è e cosa fa nel 2026.|micro|chat|Chi è|Cosa fa
+13318|AD|Pubblicità/*su YouTube|Quando conviene e come si misura.|desk|clock|Quando conviene|Come si misura
+13288|SO|Competitors/*su LinkedIn|Come analizzarli nel 2026.|lens|users|Osserva|Confronta
