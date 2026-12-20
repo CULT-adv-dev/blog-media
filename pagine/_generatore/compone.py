@@ -7,7 +7,8 @@ LEX="#hml em{font-family:inherit;font-size:inherit;line-height:inherit}#hml{max-
 ROW='[vc_row type="in_container" text_color="dark" text_align="left" top_padding="0" bottom_padding="0"][vc_column column_padding="no-extra-padding" width="1/1"][vc_column_text]'
 def fai(k):
     c=open(W+f'page_{k}.html').read(); h=tema.patch(tema.decode(c)); slug=json.load(open(W+f'meta_{k}.json'))['slug']; coda=''
-    h=h.replace('@@HSF@@',HSF).replace('@@HSC@@',HSC).replace('@@CAL@@',CAL); assert '@@' not in h
+    h=h.replace('@@HSF@@',HSF).replace('@@HSC@@',HSC).replace('@@CAL@@',CAL)
+    h=re.sub(r'@@SX:([\w.+]+)@@',lambda m:'<script>'+'\n'.join(open(W+'sx/'+x+'.js').read() for x in m[1].split('+'))+'</script>',h); assert '@@' not in h
     if k=='gu':
         n=h; h=re.sub(r'<a([^>]*)#modulo([^>]*)>Compila il modulo</a>',r'<a\1https://cultadv.com/contatti/\2>Scrivici dal form</a>',h); assert n!=h
         n=h; h=re.sub(r'<a[^>]*contatti/[^>]*>Richiedi un preventivo</a>','',h); assert n!=h

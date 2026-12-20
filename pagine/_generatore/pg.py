@@ -46,7 +46,7 @@ def griglia(h,p,L,g=1): return f'''<section class="sec"{bg(g)}><div class="w">{i
 CSSP=''
 META={}
 _f=[l for l in SRCK.split('\n') if l.startswith('fig=lambda')][0]; exec(_f)
-PAG={}; exec(open('pg_testi.py').read()); exec(open('ver_testi.py').read()); exec(open('alt_testi.py').read()); exec(open('oss_testi.py').read())
+PAG={}; exec(open('pg_testi.py').read()); exec(open('ver_testi.py').read()); exec(open('alt_testi.py').read()); exec(open('oss_testi.py').read()); exec(open('set_testi.py').read()); exec(open('strum_testi.py').read())
 m=PAG[KEY]()
 m=m.replace('class=kon','class="kon"')
 css+=CSSK+CSSL+CSSF+CSSG+'''

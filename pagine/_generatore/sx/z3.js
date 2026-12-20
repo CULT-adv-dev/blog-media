@@ -1,0 +1,5 @@
+(function(){var S=SX,g=S.g,w=S.w,D=S.D,N=S.N,E=S.E,m='p',F=function(x){return D(x,Math.abs(x)<1000?2:0)+E},up=function(){var c=g('c'),p=m==='p'?g('p'):m==='m'?c/(1-Math.min(95,g('m'))/100):c*(1+g('k')/100),u=p-c,a=u*Math.max(1,g('n'))*Math.min(100,g('q'))/100;
+w('big',p>0?D(u/p*100,1)+'%':'\u2013');w('k',c>0&&p>0?D(u/c*100,1)+'%':'\u2013');w('p',F(p));w('i',F(p*1.22));w('g',F(u));w('a',u>0?F(a):'0'+E);
+w('msg',!(p>0)?'Scrivi costo e prezzo.':u<0?'Vendi sotto costo: su ogni vendita perdi '+F(-u)+'.':u===0?'Vendi al prezzo di costo: non resta niente.':'Su 100 \u20ac incassati, te ne restano '+D(u/p*100,0)+' prima degli altri costi.')};
+S.scelta('sxModo',function(v){var c=g('c'),p=m==='p'?g('p'):m==='m'?c/(1-Math.min(95,g('m'))/100):c*(1+g('k')/100),set=function(k,x){x=Math.max(0,Math.round(x*100)/100);S.G('sti-'+k).value=x;S.G('str-'+k).value=x};
+if(v==='p')set('p',p);if(v==='m'&&p>0)set('m',Math.min(95,(p-c)/p*100));if(v==='k'&&c>0)set('k',(p-c)/c*100);m=v;S.modo(v);S.sl();up()});S.lega(up)})();
