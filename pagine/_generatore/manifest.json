@@ -226,5 +226,37 @@
  "9131": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/pagine/chi-siamo/pagina-senza-uscite.txt",
   "sha256": "5166e0b7958e9a9f6bc3ba3b7cc991646370406430e1e254ed873caa7b3ac51a"
+ },
+ "21462": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/generatore-link-utm/page.txt",
+  "sha256": "fcb9e216f6c28aa417f6ac151b85b0a3681dc7064abf39e86b06e2be2f32e202"
+ },
+ "21464": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/calcolo-roas/page.txt",
+  "sha256": "db8aea16f4e7a8c70d59ed84eb1ea129317bb9535116d13d5107a6646fee8640"
+ },
+ "21466": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/calcolatore-margine-ricarico/page.txt",
+  "sha256": "f2784d0754d81dd05d5979526c3f6b5d51ba4cddfcbd3f8775df8481e8a8304b"
+ },
+ "21467": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/generatore-link-whatsapp/page.txt",
+  "sha256": "4e40310bc86406e34eac98719c5cee444b238d7e171956e90d6b48c96fe7d9c0"
+ },
+ "21468": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/dimensioni-post-social/page.txt",
+  "sha256": "5f371e54bb3ea2c3046a2c7c1f00a25ffeeb0a9dc5917447b9da5859c1c605b7"
+ },
+ "21470": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/simulatore-budget-pubblicitario/page.txt",
+  "sha256": "6a1a01989be30f5f87def1c86dc96932edc1c605291c27e27f3e9db3ca48f883"
+ },
+ "21471": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/costo-richiamata-in-ritardo/page.txt",
+  "sha256": "df12aabe2273b138825ccb5e9ea2593b1a1c32d47be00f9e2243de821bbd594e"
+ },
+ "21474": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/3fedb59f07e66a1ff90045f145364f5ff0108a02/pagine/check-up-lead-generation/page.txt",
+  "sha256": "4fe3d6abed63fc7c7fecc8c456a4208ac112dc93f081af707e468e7de703748f"
  }
 }
