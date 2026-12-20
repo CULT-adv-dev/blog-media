@@ -141,3 +141,21 @@ def v_z8():
     q+=faqs('Domande sul check-up',[('Quanto dura il test?','Circa due minuti: sono dieci domande con tre risposte ciascuna. Puoi tornare indietro e cambiare risposta.'),('Salvate le mie risposte?','No. Il punteggio si calcola nel tuo browser e le risposte spariscono quando chiudi la pagina.'),('Devo lasciare i miei dati per vedere il risultato?','No. Punteggio e consigli compaiono subito. Se vuoi parlarne con noi, trovi il modulo in fondo alla pagina.'),('Il test sostituisce un’analisi vera?','No. Ti indica da dove cominciare. Per un’analisi servono i numeri delle campagne e delle vendite.')])
     return q+altri2('costo-richiamata-in-ritardo','simulatore-budget-pubblicitario','generatore-link-utm','calcolatore-margine-ricarico')+mod('Vuoi guardare il risultato insieme?','Raccontaci il tuo punteggio e che cosa vendi. Partiamo dal punto più debole e ti diciamo come sistemarlo.')+sx('z8')
 PAG['z8']=v_z8
+
+# 14 -------- pagina Strumenti, con i nuovi
+_st0=PAG['st']
+def v_st2():
+    global CSSP
+    q=_st0(); CSSP+='.thg{margin:56px 0 24px!important;font-size:clamp(24px,2.400vw,34px);line-height:1.2;letter-spacing:-.04em;color:#000}.thg:first-of-type{margin-top:0!important}.th5 li:nth-child(n+4){grid-column:span 3}@media(max-width:1060px){.th5 li:nth-child(5){grid-column:1/-1}}@media(max-width:720px){.thg{margin-top:40px!important}}'
+    X={u:(i,t,u,x) for i,t,u,x in TOOL+NUOVI+[('search','Osservatorio costo per lead 2026','osservatorio-costo-per-lead/','Quanto costano lead, clic e visualizzazioni nel 2026.')]}
+    li=lambda u:(lambda i,t,u,x:f'<li><a href="{S}{u}">{O(i,60)}<strong>{t}</strong><span>{x}</span><em>{"Scarica" if "guida" in u else "Apri"}{I("arrow-right",20,"#2cb466")}</em></a></li>')(*X[u+'/'])
+    G=[('Fai i conti',['calcolatore-roi','calcolo-roas','calcolatore-margine-ricarico','calcolatore-cpl-cpa','calcolatore-cpa-cpl','calcolatore-ctr']),('Prepara la campagna',['generatore-link-utm','generatore-link-whatsapp','dimensioni-post-social']),('Pianifica e controlla',['simulatore-budget-pubblicitario','osservatorio-costo-per-lead','check-up-lead-generation','costo-richiamata-in-ritardo','guida-alla-lead-generation'])]
+    assert sum(len(l) for _,l in G)==len(X)
+    b='<section class="sec" id="strumenti"><div class="w">'+intro('Scegli lo strumento','Si usano subito, senza registrazione. Solo la guida arriva via email.')+''.join(f'<h3 class="thg">{t}</h3><ul class="thb{" th5" if len(l)==5 else ""}">'+''.join(li(u) for u in l)+'</ul>' for t,l in G)+'</div></section>'
+    i=q.index('<section class="sec" id="strumenti">'); j=q.index('</section>',i)+10
+    q=q[:i]+b+q[j:]
+    for a,z in ((f'con margine, resi e tasse. {ahr("Apri il calcolatore ROI","calcolatore-roi/")}',f'con margine, resi e tasse. {ahr("Apri il calcolatore ROI","calcolatore-roi/")}. Per la sola pubblicità c’è il {ahr("calcolatore ROAS","calcolo-roas/")}.'),(f'Parti da quanto puoi spendere per un cliente. {ahr("Apri il calcolatore CPA CPL","calcolatore-cpa-cpl/")}',f'Parti da quanto puoi spendere per un cliente. {ahr("Apri il calcolatore CPA CPL","calcolatore-cpa-cpl/")}. Se non lo sai, calcola prima il {ahr("margine","calcolatore-margine-ricarico/")}.')):
+        assert a in q,a[:40]; q=q.replace(a,z)
+    return q
+PAG['st']=v_st2
+META['st'].update(t='Strumenti web marketing gratuiti: calcolatori e test | CULT adv',d='Strumenti web marketing gratuiti: calcolatori di ROI, ROAS, margine e CPL, generatori di link UTM e WhatsApp, simulatore di budget e check-up.',ogd='Calcolatori, generatori di link, simulatore di budget e check-up.')
