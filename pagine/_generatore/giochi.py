@@ -3,7 +3,7 @@ src=open('hero_prop.py').read(); ns={}; exec(src[:src.index('h0=open(')],ns)
 ic,t,r,c,lead,conf,G,L,K=[ns[x] for x in('ic','t','r','c','lead','conf','G','L','K')]
 def sym(n):
     b=ns['I0'](n,24,'currentColor'); return f'<symbol id="gi-{n}" viewBox="0 0 24 24">'+re.sub(r'^<svg[^>]*>','<g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">',b).replace('</svg>','</g></symbol>')
-ICO=['check','user-check','eye','house','graduation-cap','handshake','map-pin','map','globe','zap','calendar','lightbulb','megaphone','gamepad-2','phone','trophy','bird','flag','search','users','video','mail','message-circle','gift','rocket','store','clock','file-text','shield','trending-up']
+ICO=['check','user-check','eye','house','graduation-cap','handshake','map-pin','map','globe','zap','calendar','lightbulb','megaphone','gamepad-2','phone','trophy','bird','flag','search','users','video','mail','message-circle','gift','rocket','store','clock','file-text','shield','trending-up','magnet','arrow-up','arrow-down','arrow-left','arrow-right']
 OCA='<symbol id="gi-oca" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 5.500a2.600 2.600 0 0 1 5.200 0v5.200c0 1.200.8 1.800 2 1.800H22c0 4.300-3.200 7-8 7s-7.500-2.300-7.500-5.600c0-2.200.9-3.200.9-5.200 0-1.200-.9-1.700-.9-3.200z"/><path d="M6.500 5.500H3l3.700 2.200"/><path d="M12 19.500V22"/><path d="M15.500 19.300V22"/></g></symbol>'
 SPR='<svg width="0" height="0" style="position:absolute" aria-hidden="true">'+OCA+''.join(sym(x) for x in ICO)+'</svg>'
 def cab(tit,btn='',campo='#f4f7f5',hc=470):
@@ -43,7 +43,12 @@ def Jj(): return cab('Conquista la zona',hc=476)+VET+LG(674,'#fff')
 def Kk(): return cab('Giro d’affari',hc=476)+VET+LG(674,'#fff')+BT2
 def Ll(): return cab('Gioco dell’oca',hc=476)+VET+LG(674,'#fff')+BT
 def Mm(): return cab('Cruciverba',campo='#fff',hc=610)+'<g class="hm-gf0"></g>'+LG(558,'#000')
+PAD='<g class="hm-gd0">'+''.join(f'<g class="hm-d{z}">{r(86+n*140,690,128,84,30,K)}<use href="#gi-arrow-{a}" x="{86+n*140+42}" y="710" width="44" height="44" color="#fff"/></g>' for n,(z,a) in enumerate((('sx','left'),('su','up'),('giu','down'),('dx','right'))))+'</g>'
+def Nn(): return cab('Via i perditempo',hc=476)+VET+LG(674,'#fff')+BT
+def Oo(): return cab('Labirinto dei lead',hc=476)+VET+LG(674,'#fff')+PAD
 V=dict(
+N=('Curiosi, spam, perditempo: non sono clienti. <strong>Fermali prima che arrivino in fondo</strong>: noi lo facciamo con le domande giuste.',Nn,'Gioco: sposta il megafono e ferma i perditempo','Via i perditempo'),
+O=('Trovare clienti può sembrare un labirinto. <strong>Raccogli tutti i lead</strong> e stai lontano da chi ti fa perdere tempo.',Oo,'Gioco: raccogli i lead nel labirinto ed evita i perditempo','Labirinto dei lead'),
 J=('Ogni mercato ha i suoi concorrenti. <strong>Conquista nuove zone</strong>, una campagna alla volta: noi facciamo lo stesso per i nostri clienti.',Jj,'Gioco: conquista le regioni vicine tirando i dadi','Conquista la zona'),
 K=('Il budget va messo dove rende. <strong>Compra i canali giusti</strong> e raccogli lead a ogni giro.',Kk,'Gioco: gira sul tabellone e investi nei canali pubblicitari','Giro d’affari'),
 L=('Dal primo clic al cliente la strada è piena di ostacoli. <strong>Tira il dado</strong> e scopri quali: noi li togliamo di mezzo.',Ll,'Gioco dell’oca, dal via alla casella cliente','Gioco dell’oca'),
@@ -57,9 +62,9 @@ I=('Annuncio, gioco, risposte: <strong>mettiamo insieme i pezzi</strong> e ti co
 def figg(k):
     s=V[k][1]().replace(' aria-hidden="true" style="flex:none"','')
     for i in('hg','sh','s2','vet'): s=s.replace(f'id="{i}"',f'id="{i}{k}"').replace(f'url(#{i})',f'url(#{i}{k})')
-    ro='role="group"' if k in 'DEFGJKLM' else 'role="img"'
+    ro='role="group"' if k in 'DEFGJKLMNO' else 'role="img"'
     return f'<svg class="hm-gv hm-gj" data-g="{k}" hidden viewBox="0 0 720 830" {ro} aria-label="{V[k][2]}">{s}</svg>'
-CSSG="""#hm .hm-gj{display:block;width:100%;max-width:560px!important;margin:0 auto;-webkit-user-select:none;user-select:none;outline:0}#hm .hm-gj text{letter-spacing:-.02em}#hm .hm-gk{cursor:pointer;-webkit-tap-highlight-color:transparent;outline:0}#hm .hm-gk:focus-visible rect{stroke:#000;stroke-width:6}#hm .hm-gb0:hover rect{fill:#222}#hm .hm-gk:hover .hm-go0{stroke:#2cb466}#hm .hm-gsi .hm-go0{fill:#2cb466;stroke:#2cb466}#hm .hm-gsi>text{fill:#fff}#hm .hm-gj[data-g=G]{touch-action:pan-y}#hm .hm-gv0>path{animation:hm-gv0 1.200s ease-in-out infinite alternate}@keyframes hm-gv0{to{fill:#d5f0e0}}#hm .hm-gb1:hover rect{fill:#e6f5ec}
+CSSG="""#hm .hm-gj{display:block;width:100%;max-width:560px!important;margin:0 auto;-webkit-user-select:none;user-select:none;outline:0}#hm .hm-gj text{letter-spacing:-.02em}#hm .hm-gk{cursor:pointer;-webkit-tap-highlight-color:transparent;outline:0}#hm .hm-gk:focus-visible rect{stroke:#000;stroke-width:6}#hm .hm-gb0:hover rect{fill:#222}#hm .hm-gk:hover .hm-go0{stroke:#2cb466}#hm .hm-gsi .hm-go0{fill:#2cb466;stroke:#2cb466}#hm .hm-gsi>text{fill:#fff}#hm .hm-gj[data-g=G],#hm .hm-gj[data-g=N]{touch-action:pan-y}#hm .hm-gd0 .hm-gk{touch-action:manipulation}#hm .hm-gd0 .hm-gk:active rect{fill:#444}#hm .hm-gv0>path{animation:hm-gv0 1.200s ease-in-out infinite alternate}@keyframes hm-gv0{to{fill:#d5f0e0}}#hm .hm-gb1:hover rect{fill:#e6f5ec}
 #hm .hm-fr,#hm .hm-re{transition:opacity .2s ease}#hm .hm-fr{opacity:0}#hm .hm-su .hm-fr{opacity:1}#hm .hm-su .hm-re{opacity:0}
 #hm .hm-cz{transform-box:fill-box;transform-origin:center;animation:hm-cz 1.900s ease-in both}@keyframes hm-cz{from{transform:translateY(-60px)}to{transform:translateY(760px) rotate(var(--r));opacity:.2}}
 #hm .hm-pa{transform:translate(360px,720px);animation:hm-pa 6s cubic-bezier(.45,.05,.55,.95) infinite}@keyframes hm-pa{0%{transform:translate(318px,660px)}12%{transform:translate(304px,352px)}24%{transform:translate(404px,308px)}36%{transform:translate(412px,378px)}48%{transform:translate(540px,540px)}60%{transform:translate(420px,650px)}70%{transform:translate(300px,480px)}80%{transform:translate(200px,560px)}92%,100%{transform:translate(360px,704px)}}
