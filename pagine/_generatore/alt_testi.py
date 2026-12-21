@@ -238,7 +238,7 @@ def v_gz():
     return f'<section class="gzb"><div class="w"><div>{O("check",84)}<h1 class="h1">Grazie per averci scritto!</h1><p>Riceverai una chiamata da parte di un nostro esperto il prima possibile. Se hai fretta, chiamaci al <a href="tel:+393348633014" style="{L}">+39 334 86 33 014</a>.</p></div></div></section>'+griglia('Intanto, se vuoi','Qualcosa da leggere mentre aspetti la nostra chiamata.',LEG3,0)
 PAG['gz']=v_gz
 metaV('g2',15541,'grazie-2','','Grazie: fissa un appuntamento | CULT adv','Grazie per averci contattato: un nostro esperto ti chiamerà il prima possibile. Se preferisci, scegli tu giorno e ora della call.','Grazie','Un nostro esperto ti chiamerà. Se preferisci, scegli tu giorno e ora.')
-CAL='<div class="calendly-inline-widget" data-url="https://calendly.com/giovanni-69/30min?primary_color=2cb466" style="min-width:320px;height:700px;"></div><script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>'
+CAL='<iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dtZjxA-glvVk9FrOfS31P2OZKshKNpyl3VBgc4Vte_6R43F6nRnBt61GGoG4jAmPGl0dVroh2?gv=true" title="Prenota una call con CULT adv" loading="lazy" style="display:block;width:100%;height:720px;border:0;border-radius:24px;background:#fff"></iframe>'
 def v_g2():
     global CSSP; CSSP+=GZCSS
     return f'<section class="gzb"><div class="w"><div>{O("check",84)}<h1 class="h1">Grazie!</h1><p>Un nostro esperto ti contatterà il prima possibile.</p></div></div></section><section class="sec"><div class="w">{intro("Preferisci scegliere tu quando?","Fissa una call di 30 minuti con noi. Sarà un vero piacere conoscerti.")}@@CAL@@</div></section>'+griglia('Intanto, se vuoi','Qualcosa da leggere prima di sentirci.',LEG3,1)
