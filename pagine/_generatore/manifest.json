@@ -260,7 +260,11 @@
   "sha256": "4fe3d6abed63fc7c7fecc8c456a4208ac112dc93f081af707e468e7de703748f"
  },
  "22216": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ec212e55c05fd2b60ee4fd35d6a7489bc2f9bdf6/pagine/team/page.txt",
-  "sha256": "9187f59b26c2933273609aeaf3332034e70c456e1179d8415e9068f176684f3f"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/b4be0d56fbaf9548fa970509ae85d6d6fad52f12/pagine/team/page.txt",
+  "sha256": "d65d379fa31c46fbb652d499676e06251796f59f5022ca07f77057bb9e69209a"
+ },
+ "10129": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/b4be0d56fbaf9548fa970509ae85d6d6fad52f12/pagine/lavora-con-noi/page.txt",
+  "sha256": "7e645ab929ef1d526c0bbad361714918d813f06dcee3e679f82c2b10d4f68ed1"
  }
 }
