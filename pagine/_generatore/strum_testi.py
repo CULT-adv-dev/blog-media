@@ -231,7 +231,8 @@ def v_tm():
     svv=f'<svg class="tmcv" viewBox="0 0 600 1000" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="{W}" stroke-width="3"><rect x="2" y="2" width="596" height="996" rx="14" vector-effect="non-scaling-stroke"/><line x1="0" y1="500" x2="600" y2="500" vector-effect="non-scaling-stroke"/><ellipse cx="300" cy="500" rx="80" ry="50" vector-effect="non-scaling-stroke"/><rect x="150" y="2" width="300" height="130" vector-effect="non-scaling-stroke"/><rect x="150" y="868" width="300" height="130" vector-effect="non-scaling-stroke"/></svg>'
     lin=''.join(f'<ul class="tmlin" aria-label="{ruolo}">'+''.join(fig(s,n) for s,n in L)+'</ul>' for ruolo,L in FORM)
     q+=f'<section class="sec"><div class="w"><p class="tmcml">Scendiamo in campo con un 3-3-3. In porta c’è chi difende i conti, la fascia da capitano ce l’ha il numero 10.</p><div class="tmcmp">{svo}{svv}{lin}</div></div></section>'
-    return q+mod('Vuoi conoscerci?','Raccontaci che cosa vendi e a chi. Ti ricontatta una persona del team, non un centralino.')
+    exec(open('feste.py').read(),globals())
+    return q+mod('Vuoi conoscerci?','Raccontaci che cosa vendi e a chi. Ti ricontatta una persona del team, non un centralino.')+FESTE
 PAG['tm']=v_tm
 
 # 17 -------- lavora con noi (21/12) — riusa la vecchia bozza 10129
