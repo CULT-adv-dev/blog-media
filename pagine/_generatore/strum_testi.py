@@ -182,3 +182,21 @@ def v_g2():
     return q+griglia('Mentre aspetti','Un gioco e qualche lettura per arrivare alla call con le idee più chiare.',LEG4,0)
 PAG['g2']=v_g2
 META['g2'].update(t='Grazie: richiesta ricevuta | CULT adv',d='Grazie, abbiamo ricevuto la tua richiesta: un nostro esperto ti chiamerà il prima possibile. Se preferisci, scegli tu giorno e ora della call.',og='Prima mossa fatta!',ogd='Abbiamo ricevuto la tua richiesta: ti chiamiamo il prima possibile.')
+
+# 16 -------- pagina team (21/12)
+metaV('tm',22216,'team','team cult adv','Il team di CULT adv: chi lavora alle tue campagne','Conosci il team di CULT adv: performance marketing, social, sviluppo commerciale, amministrazione, voce e comunicazione, foto e video.','Il team di CULT adv','Le persone che lavorano alle tue campagne, dal primo caffè alla vendita.')
+UPT='https://cultadv.com/wp-content/uploads/2026/12/team-cult-adv-'
+TEAM=[('antonio-maria-duccilli','Antonio Maria Duccilli','CEO &amp; Co-Founder'),('arianna-luongo','Arianna Luongo','Performance Marketing Specialist'),('silvia-monteferri','Silvia Monteferri','Performance Marketing &amp; SMM Specialist'),('giovanni-rossi','Giovanni Rossi','Business Development Manager'),('carmen-menta','Carmen Menta','Responsabile amministrazione'),('eleonora-mancini','Eleonora Mancini','Voice &amp; Communication Consultant'),('gennaro-duccilli','Gennaro Duccilli','Co-Founder'),('virginio-favale','Virginio Favale','Fotografo e videomaker')]
+SENZA={'arianna-luongo'}
+TCSS='.thr{padding:56px 0 64px;background:#f1f3f2}.thr .h1{line-height:1.06!important;letter-spacing:-.05em;margin:0 0 18px!important}.thr .ld{max-width:760px;margin:0;font-size:20px;line-height:1.6;color:#000}@media(max-width:720px){.thr{padding:34px 0 40px}.thr .ld{font-size:18px}}'
+def v_tm():
+    global CSSP; CSSP+='''.tmg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 28px;margin:0;padding:0;list-style:none}.tmg li{margin:0;padding:0;list-style:none}.tmf{position:relative;aspect-ratio:1/1;margin:0 0 20px;border-radius:28px;overflow:hidden;background:#e4eae7}.tmf img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .4s ease,transform .6s ease}.tmg li:hover .tmf img{filter:none;transform:scale(1.03)}.tmf b{display:flex;width:100%;height:100%;align-items:center;justify-content:center;background:#2cb466;font-size:clamp(56px,6vw,92px);font-weight:700;letter-spacing:-.05em;color:#fff}.tmf:after{content:"";position:absolute;left:18px;bottom:18px;width:14px;height:14px;border-radius:50%;background:#8ec641;box-shadow:0 0 0 5px #fff}.tmg h3{margin:0 0 6px!important;font-size:22px!important;font-weight:700!important;line-height:1.25!important;letter-spacing:-.02em;color:#000!important}.tmg p{margin:0;font-size:17px;line-height:1.45;color:#3a403d}@media(prefers-reduced-motion:reduce){.tmf img{transition:none}}@media(max-width:1000px){.tmg{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 20px}}@media(max-width:520px){.tmg{gap:28px 14px}.tmf{border-radius:20px;margin-bottom:14px}.tmg h3{font-size:18px!important}.tmg p{font-size:15px}.tmf:after{left:12px;bottom:12px;width:11px;height:11px;box-shadow:0 0 0 4px #fff}}'''
+    CSSP+=TCSS
+    q=testa([('Chi siamo','agenzia-lead-generation/')],'Team','Il team di CULT adv','Le persone che pianificano, scrivono, fotografano e misurano le tue campagne. <strong>Le conosci dal primo caffè alla vendita.</strong>')
+    li=''
+    for s,n,r in TEAM:
+        f=f'<b aria-hidden="true">{"".join(w[0] for w in n.split()[:2])}</b>' if s in SENZA else f'<img src="{UPT}{s}.jpg" alt="{n}, {r.replace("&amp;","e")} di CULT adv" width="800" height="800" loading="lazy" decoding="async">'
+        li+=f'<li><div class="tmf">{f}</div><h3>{n}</h3><p>{r}</p></li>'
+    q+=f'<section class="sec"><div class="w"><ul class="tmg">{li}</ul></div></section>'
+    return q+mod('Vuoi conoscerci?','Raccontaci che cosa vendi e a chi. Ti ricontatta una persona del team, non un centralino.')
+PAG['tm']=v_tm
