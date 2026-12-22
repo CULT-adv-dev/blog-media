@@ -270,5 +270,29 @@
  "22273": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/8496267b3a73331e39db28e9c59d968fe419818d/pagine/servizio-lead-generation/page.txt",
   "sha256": "17cab2a345d7f2d9b8779becaac7062d8a15ccb4091b24ace73273f793ce06eb"
+ },
+ "22300": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/75de0c55d7407aba27da9e18f87342d932ab5dd1/pagine/lead-generation-google-ads/page.txt",
+  "sha256": "0549f8388b4468dbb64d103220b778ca57d2819a11825ffa128c32a5ba875a27"
+ },
+ "22301": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/75de0c55d7407aba27da9e18f87342d932ab5dd1/pagine/lead-generation-facebook/page.txt",
+  "sha256": "c5414f7f29ac8210ccfb2b7c73680fcb92ac52ae802ad2ea0d0f480dda9e7ef6"
+ },
+ "22302": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/75de0c55d7407aba27da9e18f87342d932ab5dd1/pagine/lead-generation-tiktok/page.txt",
+  "sha256": "8cce00eb483bce42a6eff7c4eea2443d05462caf408301841f5e9213b001e61c"
+ },
+ "22303": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/75de0c55d7407aba27da9e18f87342d932ab5dd1/pagine/lead-generation-linkedin/page.txt",
+  "sha256": "8f02b8f41d22e8ee8b8dbdf334f09a2b292d1401a07bbcb5e7cab545431dae48"
+ },
+ "22304": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/75de0c55d7407aba27da9e18f87342d932ab5dd1/pagine/lead-generation-whatsapp/page.txt",
+  "sha256": "648f8a5dbc8d98aec245a2731bd06a6f3252c902ccf5a74fa5ef376daeda9f50"
+ },
+ "22305": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/75de0c55d7407aba27da9e18f87342d932ab5dd1/pagine/pubblicita-su-chatgpt/page.txt",
+  "sha256": "e3248a6288e30c1209a0ef844719828f2ccd78336343dac9eaeb8193b4cfc92c"
  }
 }
