@@ -266,5 +266,9 @@
  "10129": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/b4be0d56fbaf9548fa970509ae85d6d6fad52f12/pagine/lavora-con-noi/page.txt",
   "sha256": "7e645ab929ef1d526c0bbad361714918d813f06dcee3e679f82c2b10d4f68ed1"
+ },
+ "22273": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/8496267b3a73331e39db28e9c59d968fe419818d/pagine/servizio-lead-generation/page.txt",
+  "sha256": "17cab2a345d7f2d9b8779becaac7062d8a15ccb4091b24ace73273f793ce06eb"
  }
 }
