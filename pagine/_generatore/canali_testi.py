@@ -1,21 +1,31 @@
 # pagine di lead generation per canale + pubblicità su ChatGPT (22/12/2026)
 HUB=('target','Il servizio di lead generation','lead-generation/')
 CANALI=[('search','Google Ads','lead-generation-google-ads/'),('users','Facebook e Instagram','lead-generation-facebook/'),('music-2','TikTok','lead-generation-tiktok/'),('briefcase','LinkedIn','lead-generation-linkedin/'),('message-circle','WhatsApp','lead-generation-whatsapp/'),('bot','ChatGPT Ads','pubblicita-su-chatgpt/')]
+WAC='https://api.whatsapp.com/send?phone=393348633014&amp;text=Ciao!%20Vorrei%20informazioni%20sulla%20lead%20generation.'
+CTACSS=""".ctb{padding:40px 0}.ctb .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px;padding-top:34px;padding-bottom:34px;border-radius:28px;background:#eaf7ef}.ctb p{margin:0;max-width:640px;font-size:22px;font-weight:700;line-height:1.3;letter-spacing:-.02em;color:#000}.ctb div{display:flex;flex-wrap:wrap;gap:12px}.ctb a{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 24px;border-radius:99px;font-size:16px;font-weight:700;text-decoration:none!important}.ctb a.c1{background:#2cb466;color:#fff!important}.ctb a.c2{border:2px solid #000;color:#000!important}
+.ctb .w,.ctb a{box-sizing:border-box}@media(max-width:1180px){.ctb .w{width:auto!important;max-width:none!important;margin:0 20px!important}}@media(max-width:720px){.ctb{padding:28px 0}.ctb .w{padding:26px 22px}.ctb p{font-size:19px}.ctb div,.ctb a{width:100%;justify-content:center}}"""
+def ctab(t,b='Richiedi un preventivo gratuito'):
+    return f'<section class="ctb"><div class="w"><p>{t}</p><div><a class="c1" href="#modulo">{b}</a><a class="c2" href="{WAC}" target="_blank" rel="noopener">{I("message-circle",20,"#000")}Scrivici su WhatsApp</a></div></div></section>'
 def canv(u,nome,h1,lead,sc,nu,chi,form,gam,met,ban,fq,ult):
     global CSSP
-    CSSP+=VCSS
+    van,met,ct=VAN[u],(met[0].replace('Il nostro metodo per','Come operiamo su'),OPE[u]),CTX[u]
+    CSSP+=VCSS+CTACSS
     q=top('X',h1,lead,'Richiedi un preventivo',scena(*sc)); i=q.index('<p class="bc">'); j=q.index('</p>',i)
     q=q[:i]+f'<p class="bc"><a href="{S}">CULT adv</a> &#187; <a href="{S}lead-generation/">Lead Generation</a> &#187; {nome}'+q[j:]
-    q=q.replace('href="#risultati"','href="#formati"').replace('Vai ai risultati','Come lavoriamo')
+    q=q.replace('href="#risultati"','href="#come"').replace('Vai ai risultati','Come lavoriamo')
     q+=nums(nu)
     q+=CERTA
-    q+=due(chi[0],chi[1],box(chi[2],chi[3]))
-    q+=cards(form[0],form[1],form[2],1,'formati')
-    q+=due(gam[0],gam[1],box(gam[2],gam[3],1))
-    q+=metodo(met[0],met[1],1)
-    q+=banner(ban[0],ban[1],'Parliamone')
+    q+=cards(van[0],van[1],van[2],0,'vantaggi')
+    q+=ctab(ct[0])
+    q+=due(chi[0],chi[1],box(chi[2],chi[3]),1)
+    q+=cards(form[0],form[1],form[2],0,'formati')
+    q+=ctab(ct[1],'Parla con un esperto')
+    q+=due(gam[0],gam[1],box(gam[2],gam[3],1),1)
+    q+=metodo(met[0],met[1]).replace('<section class="sec">','<section class="sec" id="come">',1)
+    q+=banner(ban[0],ban[1],'Richiedi un preventivo gratuito')
     q+=casi('baro')+CERTB
     q+=faqs(*fq)
+    q+=ctab(ct[2])
     al=[c for c in CANALI if c[2]!=u]+[HUB]
     q+=G3(griglia('Lead generation sugli altri canali','Ogni canale incontra le persone in un momento diverso. Spesso il risultato migliore arriva dal mix giusto.',al,0))
     return q+mod(*ult)
@@ -112,3 +122,53 @@ def v_cgp():
     q+=G3(griglia('Lead generation sugli altri canali','Ogni canale incontra le persone in un momento diverso. Spesso il risultato migliore arriva dal mix giusto.',[c for c in CANALI if c[2]!='pubblicita-su-chatgpt/']+[HUB],0))
     return q+mod('Vuoi fare pubblicità su ChatGPT?','Raccontaci che cosa vendi e a chi. Ti rispondiamo con una prima idea di campagna e un preventivo gratuito.')
 PAG['cgp']=v_cgp
+
+# ---- vantaggi, come operiamo e CTA per canale (22/12, sera)
+VAN={
+'lead-generation-google-ads/':('I vantaggi della lead generation su Google Ads','Perché Google è spesso il primo canale da attivare quando servono contatti pronti a comprare.',[
+ ('target','Intercetti chi ha già bisogno','La persona sta cercando proprio quello che vendi. Non devi convincerla che le serve.'),
+ ('clock','Risultati in pochi giorni','Le campagne sulla rete di ricerca portano contatti fin dai primi giorni dopo il lancio.'),
+ ('map-pin','Zone precise','Mostri gli annunci solo dove lavori: una città, una provincia, un raggio di chilometri.'),
+ ('wallet','Paghi i clic, non le visualizzazioni','Il budget va solo su chi entra nella tua pagina, e lo controlli giorno per giorno.'),
+ ('scan-search','Parole chiave misurabili','Sai quali ricerche portano lead e vendite, e tagli quelle che sprecano budget.'),
+ ('badge-check','Il supporto di Google','Da Google Partner abbiamo accesso a team, formazione e strumenti in più per le tue campagne.')]),
+'lead-generation-facebook/':('I vantaggi della lead generation su Facebook e Instagram','Perché Meta è il canale che fa nascere la domanda, anche prima che il cliente la cerchi.',[
+ ('users','Un pubblico enorme','In Italia la gran parte degli adulti usa Facebook o Instagram ogni giorno.'),
+ ('target','Targeting per persone','Età, zona, interessi e comportamenti: scegli chi vedere, non solo che cosa cercano.'),
+ ('wallet','Costi per lead contenuti','Spesso il costo per lead è più basso che sulla ricerca, a parità di settore.'),
+ ('monitor-play','Il prodotto si fa vedere','Video, foto e caroselli mostrano il prodotto all’opera, prima e dopo.'),
+ ('form-input','Contatto in due tocchi','Con i moduli istantanei i dati si compilano da soli e la persona non esce dall’app.'),
+ ('repeat','Ritorni da chi ti ha visto','Il remarketing riprende chi ha guardato il video o aperto il modulo senza finirlo.')]),
+'lead-generation-tiktok/':('I vantaggi della lead generation su TikTok','Perché TikTok è il canale dove le persone scoprono prodotti nuovi, ogni giorno.',[
+ ('sparkles','Attenzione vera','Su TikTok si guarda il video a tutto schermo, con l’audio: il messaggio arriva.'),
+ ('users','Un pubblico più ampio di quanto pensi','Non ci sono solo i giovanissimi: molti adulti lo usano per scoprire prodotti.'),
+ ('wallet','Concorrenza ancora bassa','In molti settori gli inserzionisti sono meno che su Meta e Google, e i costi lo riflettono.'),
+ ('monitor-play','Un video fa il lavoro di dieci annunci','Quando un contenuto funziona, l’algoritmo lo porta a un pubblico sempre più grande.'),
+ ('handshake','La forza dei creator','Persone reali raccontano il prodotto con il loro linguaggio, e convincono di più.'),
+ ('form-input','Moduli dentro l’app','Il contatto si lascia senza uscire da TikTok, nel momento in cui nasce la curiosità.')]),
+'lead-generation-linkedin/':('I vantaggi della lead generation su LinkedIn','Perché nel B2B nessun altro canale ti fa scegliere con questa precisione con chi parlare.',[
+ ('id-card','Targeting per ruolo','Raggiungi direttori, titolari e responsabili, non semplici utenti.'),
+ ('building-2','Aziende scelte una per una','Puoi mostrare gli annunci solo ai dipendenti delle aziende che vuoi conquistare.'),
+ ('briefcase','Contesto professionale','Su LinkedIn le persone pensano al lavoro: è il momento giusto per parlare di affari.'),
+ ('form-input','Moduli già compilati','Nome, ruolo e azienda arrivano dal profilo: il contatto deve solo confermare.'),
+ ('chart-line','Contatti di valore alto','Un lead costa di più, ma un cliente B2B vale molto di più.'),
+ ('file-text','Fiducia prima della vendita','Guide e contenuti utili ti fanno conoscere come esperto prima della telefonata.')]),
+'lead-generation-whatsapp/':('I vantaggi della lead generation su WhatsApp','Perché la conversazione è il modo più naturale per trasformare un interesse in un appuntamento.',[
+ ('message-circle','L’app più usata','WhatsApp è installato su quasi tutti gli smartphone italiani e si apre ogni giorno.'),
+ ('zap','Risposta immediata','La chat parte con un tocco dall’annuncio, senza moduli da compilare.'),
+ ('bot','Qualifica automatica','Il chatbot fa le domande giuste a qualunque ora, anche di notte e nei festivi.'),
+ ('calendar','Appuntamenti in chat','Il contatto sceglie giorno e ora della chiamata senza uscire da WhatsApp.'),
+ ('repeat','Contatto che resta aperto','Puoi riprendere la conversazione con chi non ha risposto al telefono.'),
+ ('badge-check','Partner ufficiali','Siamo WhatsApp Business Partner e Landbot Certified Agency.')])}
+OPE={
+'lead-generation-google-ads/':[('Analisi','Studiamo ricerche, concorrenti e costi per clic del tuo settore e della tua zona.'),('Parole chiave','Scegliamo le ricerche con intenzione d’acquisto e prepariamo le parole chiave negative.'),('Annunci','Scriviamo annunci diversi per ogni gruppo di ricerche, con estensioni e chiamate.'),('Landing gamificata','Creiamo la pagina su cui arriva il clic, con un quiz che qualifica il contatto.'),('Tracciamento','Colleghiamo lead, chiamate e vendite a Google Ads, Analytics e al tuo CRM.'),('Ottimizzazione','Ogni settimana rivediamo aste, ricerche, annunci e pagine, e ti mandiamo i numeri.')],
+'lead-generation-facebook/':[('Pubblico','Definiamo chi è il tuo cliente ideale e costruiamo pubblici simili ai tuoi clienti migliori.'),('Creatività','Prepariamo video, foto e testi diversi, pensati per il feed, le Storie e i Reels.'),('Percorso','Scegliamo tra modulo istantaneo, landing gamificata o chat su WhatsApp.'),('Domande','Inseriamo le domande che separano i curiosi da chi vuole davvero comprare.'),('Tracciamento','Installiamo pixel e Conversions API e rimandiamo a Meta i lead che diventano vendite.'),('Ottimizzazione','Spostiamo il budget sulle creatività e sui pubblici che portano clienti, ogni settimana.')],
+'lead-generation-tiktok/':[('Strategia','Capiamo se TikTok fa per il tuo prodotto e quale pubblico raggiungere.'),('Idee e script','Scriviamo concept pensati per il formato verticale e per i primi tre secondi.'),('Produzione','Giriamo i video con noi, con il tuo team o con i creator più adatti.'),('Percorso','Colleghiamo i video a moduli istantanei o a una landing gamificata.'),('Tracciamento','Misuriamo con il pixel e l’API eventi di TikTok, fino alla vendita.'),('Rinnovo','Mettiamo alla prova nuovi video ogni settimana, perché su TikTok tutto si consuma in fretta.')],
+'lead-generation-linkedin/':[('Cliente ideale','Definiamo settori, ruoli, dimensioni e, se serve, l’elenco delle aziende da raggiungere.'),('Offerta','Scegliamo che cosa offrire in cambio del contatto: una guida, una demo, un audit.'),('Contenuti','Prepariamo annunci, documenti e video che spiegano il valore del servizio.'),('Lead Gen Forms','Costruiamo moduli brevi con le domande che servono al commerciale.'),('CRM','Mandiamo i contatti al tuo CRM con ruolo, azienda e risposte.'),('Nutrimento','Seguiamo chi non è pronto con retargeting e contenuti, fino all’incontro.')],
+'lead-generation-whatsapp/':[('Percorso','Disegniamo la conversazione domanda per domanda, a partire da chi deve ricevere il contatto.'),('Numero e API','Attiviamo WhatsApp Business API sul tuo numero aziendale.'),('Chatbot','Costruiamo il chatbot con Landbot, con pulsanti al posto delle risposte da scrivere.'),('Annunci','Portiamo in chat le persone giuste con campagne su Meta e Google.'),('CRM e team','Ogni conversazione diventa un lead, e la chat passa al commerciale quando serve.'),('Ottimizzazione','Guardiamo dove le persone si fermano e miglioriamo domande e messaggi.')]}
+CTX={
+'lead-generation-google-ads/':('Vuoi sapere quanto può costarti un cliente da Google Ads?','Hai già un account Google Ads? Lo analizziamo insieme.','Pronto a intercettare chi ti sta già cercando?'),
+'lead-generation-facebook/':('Vuoi più contatti da Facebook e Instagram, ma di qualità?','Ti mostriamo come costruiremmo la tua prima campagna.','Pronto a far nascere nuova domanda per il tuo prodotto?'),
+'lead-generation-tiktok/':('Il tuo prodotto può funzionare su TikTok? Scopriamolo.','Ti proponiamo le prime idee di video, senza impegno.','Pronto a farti scoprire da un nuovo pubblico?'),
+'lead-generation-linkedin/':('Vuoi parlare con i decisori delle aziende giuste?','Raccontaci chi è il tuo cliente ideale.','Pronto a riempire l’agenda dei tuoi commerciali B2B?'),
+'lead-generation-whatsapp/':('Vuoi vedere come sarebbe la conversazione con i tuoi clienti?','Ti prepariamo una prima bozza del chatbot.','Pronto a portare i tuoi lead su WhatsApp?')}
