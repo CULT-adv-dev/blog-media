@@ -1,7 +1,7 @@
 import subprocess,tema,strutturati,os,re,glob,sys
 from playwright.sync_api import sync_playwright
 B='/home/claude/blog-media/'
-X={'ghione':('casi2.py ghione','page_ghione.html',B+'casi-studio/ghione/','page.txt','marketing-per-teatro-un-case-study-di-successo-firmato-cult-adv'),'abracadabra':('casi2.py abracadabra','page_abracadabra.html',B+'casi-studio/abracadabra/','page.txt','marketing-spettacolo-abracadabra'),'casi':('casi.py','page_casi.html',B+'pagine/casi-studio/','casi-studio.txt','casi-studio')}
+X={'ghione':('casi2.py ghione','page_ghione.html',B+'casi-studio/ghione/','page.txt','marketing-per-teatro-un-case-study-di-successo-firmato-cult-adv'),'abracadabra':('casi2.py abracadabra','page_abracadabra.html',B+'casi-studio/abracadabra/','page.txt','marketing-spettacolo-abracadabra'),'risolvi':('casi2.py risolvi','page_risolvi.html',B+'casi-studio/risolvi/','page.txt','lead-generation-sovraindebitamento'),'casi':('casi.py','page_casi.html',B+'pagine/casi-studio/','casi-studio.txt','casi-studio')}
 loc={}
 for f in glob.glob(B+'**/*.*',recursive=True)+glob.glob('/home/claude/w/home/*.*')+glob.glob('/tmp/teatro*'): loc.setdefault(os.path.basename(f),f)
 def route(r):

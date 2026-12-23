@@ -164,8 +164,8 @@
   "sha256": "bc9e82af96ca16c513c893e968688d3fb97f3fd1b7359337660961fd82f0defe"
  },
  "20485": {
-  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/ac06b6b287b0889ba5a3e5b837d835bb8e50c7d2/pagine/casi-studio/casi-studio.txt",
-  "sha256": "bcec794dbf63967f7fd6ef6f876c931b6851006d5958c89f83d6dea2433c945f"
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/752502709790f43f1cbe00b646e3e6119579130a/pagine/casi-studio/casi-studio.txt",
+  "sha256": "b77553a66caab7fed7bb20f48404e5f5a430b117fa96c54655af4b10a8dda2e0"
  },
  "12495": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/d009b2ddf63def16c9841b4f4f34b69d18839cd8/pagine/home/home.txt",
@@ -298,5 +298,9 @@
  "22357": {
   "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/7b7f1a11178232d2298e4a80576ac9acffc6e529/pagine/lead-generation-gamification/page.txt",
   "sha256": "677eb4c7ff95cc7ad09d31f38c2d89ff688d67573fd0efafdd070434e57cecab"
+ },
+ "22398": {
+  "url": "https://raw.githubusercontent.com/CULT-adv-dev/blog-media/752502709790f43f1cbe00b646e3e6119579130a/casi-studio/risolvi/page.txt",
+  "sha256": "3800e59a90b17f967e23c9f617c5dd5c70e665787ec50cd50a208e4ce456fb22"
  }
 }

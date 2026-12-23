@@ -12,8 +12,8 @@ nums=lambda L:'<section class="nb"><div class="w"><dl class="nm kn">'+''.join(f'
 def sfida(h,ps,tit,li):
     return f'''<section class="sec"><div class="w ksf"><div><h2 style="{H2}">{h}</h2>{''.join(f'<p>{p}</p>' for p in ps)}</div><div class="kbx"><h3>{tit}</h3><ul class="kl">{''.join(ck(x) for x in li)}</ul></div></div></section>'''
 def faqs(tit,Q): return f'''<section class="sec fa" style="background:#f4f7f5"><div class="w g2"><div style="display:flex;flex-direction:column;gap:22px;align-items:flex-start">{T("chatbot",130)}<h2 style="{H2}">{tit}</h2></div><div class="fq">'''+''.join(f'<details{" open" if n==0 else ""}><summary>{q}{I("plus",26,"#2cb466")}</summary><p>{x}</p></details>' for n,(q,x) in enumerate(Q))+'</div></div></section>'
-ALT=[('arquati','Arquati','300.000+ lead, dato stimato','performance-marketing-arquati/'),('unipolsai','UnipolSai','+30% di conversion rate','lead-generation-unipolsai/'),('acorn','Acorn Montascale','23 vendite in meno di tre mesi','lead-generation-montascale-acorn/'),('baro','Barò Cosmetics','10.000+ lead da TikTok','cult-adv-diventa-il-primo-case-study-tiktok-su-pmi/'),('ghione','Teatro Ghione','Migliaia di eventi, fatturato cresciuto di 10 volte','marketing-per-teatro-un-case-study-di-successo-firmato-cult-adv/'),('abracadabra','Abracadabra','100.000+ spettatori e sei anni di sold out','marketing-spettacolo-abracadabra/')]
-VIC={'ghione':['abracadabra','arquati','unipolsai','acorn'],'abracadabra':['ghione','arquati','unipolsai','baro']}
+ALT=[('arquati','Arquati','300.000+ lead, dato stimato','performance-marketing-arquati/'),('unipolsai','UnipolSai','+30% di conversion rate','lead-generation-unipolsai/'),('acorn','Acorn Montascale','23 vendite in meno di tre mesi','lead-generation-montascale-acorn/'),('baro','Barò Cosmetics','10.000+ lead da TikTok','cult-adv-diventa-il-primo-case-study-tiktok-su-pmi/'),('ghione','Teatro Ghione','Migliaia di eventi, fatturato cresciuto di 10 volte','marketing-per-teatro-un-case-study-di-successo-firmato-cult-adv/'),('abracadabra','Abracadabra','100.000+ spettatori e sei anni di sold out','marketing-spettacolo-abracadabra/'),('risolvi','Risolvi il tuo Debito','50.000+ lead in cinque Paesi','lead-generation-sovraindebitamento/')]
+VIC={'risolvi':['unipolsai','arquati','acorn','baro'],'baro':['arquati','unipolsai','acorn','ghione'],'ghione':['abracadabra','arquati','unipolsai','acorn'],'abracadabra':['ghione','arquati','unipolsai','baro']}
 def altricasi(me): return f'''<section class="sec"><div class="w"><div class="kr"><h2 style="{H2}">Gli altri casi studio</h2><a href="{CS}" style="{L}">Vedi tutti i casi studio</a></div><div class="kal">'''+''.join(f'<a href="{S}{h}"><strong>{n}</strong><span>{t}</span>{I("arrow-up-right",28,"#2cb466")}</a>' for i,n,t,h in sorted(ALT,key=lambda x:(VIC.get(me,[])+[x[0]]).index(x[0])) if (i in VIC[me] if me in VIC else i not in(me,'abracadabra')))+'</div></div></section>'
 def tabs(gid,items):
     return f'''<div class="ktb" data-k="{gid}"><div class="kbt" role="group">'''+''.join(f'<button type="button" aria-pressed="{"true" if n==0 else "false"}" data-n="{n}"{" class=kon" if n==0 else ""}>{x[0]}</button>' for n,x in enumerate(items))+'</div><div class="kpn">'+''.join(f'<div class="kpl{" kon" if n==0 else ""}" data-n="{n}">{x[1]}</div>' for n,x in enumerate(items))+'</div></div>'
@@ -23,6 +23,8 @@ fig=lambda f,al,w,hh,t,x:f'<figure class="kfg"><img src="{UP}{f}.webp" alt="{al}
 B='case-study-tiktok-baro-cosmetics-'; G='marketing-per-teatro-ghione-'
 if which=='abracadabra':
     exec(open('abra_testi.py').read())
+elif which=='risolvi':
+    exec(open('risolvi_testi.py').read())
 elif which=='baro':
     play='<path d="M0-15l26 15-26 15z" fill="#fff"></path>'
     heart=lambda x,y,s,c,k2:f'<g transform="translate({x} {y}) scale({s})"><path class="khr {k2}" d="M0 22C-30 2-27-20-11-20-4-20 0-13 0-10 0-13 4-20 11-20 27-20 30 2 0 22Z" fill="{c}"></path></g>'
